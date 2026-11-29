@@ -2,6 +2,7 @@
 output/
 tmp/
 AUDITORIA_WEB_PROFESIONAL.md
+lisboalegalgroup-audit/
 
 # Material interno y herramientas de generación.
 .vscode/

@@ -22,14 +22,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Conozca a Gustavo San Andrés, socio de Lisboa Legal Group en Guayaquil, con experiencia en derecho empresarial y estrategia financiera.">
     <title>Gustavo San Andrés | Lisboa Legal Group</title>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/site-modern.css">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-
-    <!-- SEO Site Name Configuration -->
+<!-- SEO Site Name Configuration -->
     <meta property="og:site_name" content="Lisboa Legal Group">
 
     <!-- Schema.org JSON-LD Person (E-E-A-T) -->
@@ -79,14 +77,21 @@
 </head>
 
 <body class="profile-page site-modern">
+    <div class="llg-grain-overlay" aria-hidden="true"></div>
     <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
-    <header class="scrolled">
+        <header class="scrolled">
         <div class="container navbar">
-            <a href="./" class="logo-container">
+            <a href="./" class="logo-container" aria-label="Lisboa Legal Group — Inicio">
                 <img src="logo-full.png" alt="Lisboa Legal Group Logo" class="logo-img" width="192" height="192" decoding="async">
+                <span class="logo-wordmark">
+                    <strong>Lisboa Legal Group</strong>
+                    <small>Estudio Jurídico</small>
+                </span>
             </a>
-            <button type="button" class="menu-toggle" id="mobile-menu" aria-label="Abrir menú principal" aria-expanded="false" aria-controls="primary-navigation"><i class="fas fa-bars" aria-hidden="true"></i></button>
-                <nav>
+            <button type="button" class="menu-toggle" id="mobile-menu" aria-label="Abrir menú principal" aria-expanded="false" aria-controls="primary-navigation">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+            <nav aria-label="Navegación principal">
                 <ul class="nav-links" id="primary-navigation">
                     <li>
                         <a href="./">Inicio</a>
@@ -103,10 +108,15 @@
                     <li>
                         <a href="./#contacto">Contacto</a>
                     </li>
+                    <li class="nav-mobile-cta">
+                        <a href="https://wa.me/593990967952" target="_blank" rel="noopener noreferrer" class="nav-wa-direct">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i> Atención directa · 099 096 7952
+                        </a>
+                    </li>
                 </ul>
             </nav>
-            <div style="display: flex; align-items: center; gap: 20px;">
-                <div class="lang-switch" aria-label="Idioma del sitio"><span lang="es" aria-current="true">ES</span></div>
+            <div class="navbar-actions">
+                <div class="lang-switch" aria-label="Idioma del sitio"><span lang="es" aria-current="true">ES · EC</span></div>
                 <a href="./#contacto" class="btn btn-gold mobile-hidden">Consulta</a>
             </div>
         </div>
@@ -117,22 +127,22 @@
     <!-- PROFILE HERO -->
     <section class="profile-hero-section">
         <!-- BREADCRUMB -->
-        <div class="container profile-breadcrumb" data-aos="fade-down" data-aos-duration="600">
+        <div class="container profile-breadcrumb" data-reveal="up">
             <a href="./">Inicio</a> <span>/</span> <a href="./#equipo">Equipo</a> <span>/</span> Gustavo San Andrés
         </div>
 
         <div class="container">
             <div class="profile-hero-flex">
-                <div class="profile-hero-left" data-aos="fade-right" data-aos-duration="1000">
+                <div class="profile-hero-left" data-reveal="up">
                     <img loading="lazy" src="gustavo.webp" alt="Gustavo San Andrés" width="1024" height="1536" decoding="async">
                 </div>
                 <div class="profile-hero-right">
-                    <h1 class="profile-name" data-aos="fade-up" data-aos-delay="100" data-aos-duration="800">Gustavo</h1>
-                    <h2 class="profile-lastname" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">San Andrés</h2>
-                    <p class="profile-role" data-aos="fade-up" data-aos-delay="300" data-aos-duration="800">Socio</p>
-                    <p class="profile-desc" data-aos="fade-up" data-aos-delay="400" data-aos-duration="800">Experto en derecho empresarial y estrategias financieras.</p>
+                    <h1 class="profile-name" data-reveal="up">Gustavo</h1>
+                    <h2 class="profile-lastname" data-reveal="up">San Andrés</h2>
+                    <p class="profile-role" data-reveal="up">Socio</p>
+                    <p class="profile-desc" data-reveal="up">Experto en derecho empresarial y estrategias financieras.</p>
 
-                    <div class="profile-social-icons" data-aos="fade-up" data-aos-delay="500" data-aos-duration="800">
+                    <div class="profile-social-icons" data-reveal="up">
                         <a href="tel:+593990967952" aria-label="Llamar"><i aria-hidden="true" class="fas fa-phone-alt"></i></a>
                         <a href="mailto:lisboalegalgroup@gmail.com" aria-label="Enviar correo"><i aria-hidden="true" class="fas fa-envelope"></i></a>
                         <a href="https://www.linkedin.com/in/gustavo-san-andres-moreno/" target="_blank" aria-label="LinkedIn" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
@@ -146,12 +156,12 @@
     <!-- PROFILE TABS -->
     <section class="profile-tabs-section">
         <div class="container">
-            <div class="profile-tabs-nav" data-aos="fade-up" data-aos-delay="600" data-aos-duration="800">
+            <div class="profile-tabs-nav" data-reveal="up">
                 <button class="profile-tab-btn active" onclick="openProfileTab(event, 'experiencia')">Experiencia y Trayectoria Profesional</button>
                 <button class="profile-tab-btn" onclick="openProfileTab(event, 'estudios')">Estudios</button>
             </div>
 
-            <div class="profile-tabs-content" data-aos="fade-up" data-aos-delay="700" data-aos-duration="800">
+            <div class="profile-tabs-content" data-reveal="up">
                 <div id="experiencia" class="profile-tab-pane active">
                     <div class="profile-tab-content-text">
                         <p>Con más de una década de experiencia continua en el ejercicio del derecho, he consolidado una trayectoria sólida, dinámica y versátil en el patrocinio legal y la asesoría estratégica. Desde el inicio de mi carrera profesional en 2014, he enfocado mi práctica en la resolución de controversias de diversa índole y en el blindaje jurídico de mis representados.</p>
@@ -207,17 +217,26 @@
     }
     </script>
 
-<footer class="new-footer">
-    <video class="footer-video" autoplay loop muted playsinline preload="metadata" poster="oficina-aerea.webp" aria-hidden="true" tabindex="-1">
-        <source src="videolisboa.mp4" type="video/mp4">
-    </video>
+    <div class="llg-dusk-bridge" aria-hidden="true"></div>
+
+    <footer class="new-footer">
+        <video class="footer-video" autoplay loop muted playsinline preload="none" poster="oficina-aerea.webp" aria-hidden="true" tabindex="-1">
+            <source src="videolisboa.mp4" type="video/mp4">
+        </video>
 
         <div class="footer-overlay"></div>
         <div class="container footer-content-wrapper">
+            <div class="footer-monument" aria-hidden="true">
+                <span>RIGOR, VISIÓN</span>
+                <em>Y COMPROMISO.</em>
+            </div>
+
             <div class="footer-top">
                 <div class="footer-brand">
                     <img loading="lazy" src="logo-full.png" alt="Lisboa Legal Group" class="footer-logo-new" width="192" height="192" decoding="async">
+                    <p class="footer-brand-statement">Estudio jurídico y consultoría empresarial con sede en Guayaquil y patrocinio en todo el territorio ecuatoriano.</p>
                 </div>
+
                 <div class="footer-locations">
                     <div class="footer-location-title">
                         <h3>Ubicación</h3>
@@ -228,27 +247,50 @@
                             <h4>MATRIZ GUAYAQUIL</h4>
                             <ul>
                                 <li><i aria-hidden="true" class="fas fa-map-marker-alt"></i> <span>Vélez 220 entre Chile y Chimborazo.<br>Edificio Finansa</span></li>
-                                <li><i aria-hidden="true" class="fas fa-phone-alt"></i> <span>(+593) 9 90967952</span></li>
+                                <li><i aria-hidden="true" class="fas fa-phone-alt"></i> <a href="tel:+593990967952">(+593) 9 90967952</a></li>
                                 <li><i aria-hidden="true" class="fas fa-envelope"></i> <a href="mailto:lisboalegalgroup@gmail.com">lisboalegalgroup@gmail.com</a></li>
                             </ul>
                         </div>
                     </div>
                 </div>
+
+                <nav class="footer-navigation" aria-label="Enlaces del pie de página">
+                    <h3>Explore</h3>
+                    <div class="line"></div>
+                    <ul>
+                        <li><a href="./#quienes-somos">La firma</a></li>
+                        <li><a href="areas-de-practica.html">Áreas de práctica</a></li>
+                        <li><a href="./#equipo">Nuestros socios</a></li>
+                        <li><a href="herramientas-legales.html">Herramientas legales</a></li>
+                        <li><a href="./#contacto">Solicitar consulta</a></li>
+                    </ul>
+                </nav>
             </div>
+
             <div class="footer-divider"></div>
+
             <div class="footer-bottom">
-                <div class="footer-empty"></div>
-                <div class="footer-copy">
-                    <p>2026. Todos los derechos reservados</p>
-                    <div class="footer-links-new">
-                        <a href="aviso-legal.html">Aviso legal</a> | <a href="privacidad.html">Política de Privacidad</a>
-                    </div>
-                </div>
                 <div class="footer-social">
                     <a href="https://www.facebook.com/profile.php?id=61581507116446" target="_blank" aria-label="Facebook" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-facebook-f"></i></a>
                     <a href="https://www.instagram.com/lisboalegalgroup/" target="_blank" aria-label="Instagram" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-instagram"></i></a>
                     <a href="https://www.linkedin.com/company/lisboa-legal-group/?viewAsMember=true" target="_blank" aria-label="LinkedIn" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
                     <a href="https://wa.me/593990967952" target="_blank" aria-label="WhatsApp" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-whatsapp"></i></a>
+                </div>
+
+                <div class="footer-copy">
+                    <p>© 2026 Lisboa Legal Group. Todos los derechos reservados.</p>
+                    <div class="footer-links-new">
+                        <a href="aviso-legal.html">Aviso legal</a>
+                        <span aria-hidden="true">·</span>
+                        <a href="privacidad.html">Política de Privacidad</a>
+                    </div>
+                </div>
+
+                <div class="footer-controls">
+                    <button type="button" class="footer-motion-btn" data-motion-toggle aria-pressed="false">
+                        <span class="llg-motion-dot" aria-hidden="true"></span>
+                        <span class="llg-motion-label">Pausar movimiento</span>
+                    </button>
                 </div>
             </div>
         </div>
@@ -256,76 +298,8 @@
 
 
 
-    <!-- Mobile Menu Toggle Script -->
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const mobileMenu = document.getElementById('mobile-menu');
-            const navLinks = document.querySelector('.nav-links');
-            const menuIcon = mobileMenu ? mobileMenu.querySelector('i') : null;
-
-            if (mobileMenu && navLinks && menuIcon) {
-                mobileMenu.addEventListener('click', function(e) {
-                    e.stopPropagation(); // Prevenir burbujeo
-                    navLinks.classList.toggle('active');
-
-                    // Toggle icono Hamburguesa/Cruz
-                    if (navLinks.classList.contains('active')) {
-                        menuIcon.classList.remove('fa-bars');
-                        menuIcon.classList.add('fa-times');
-                    } else {
-                        menuIcon.classList.remove('fa-times');
-                        menuIcon.classList.add('fa-bars');
-                    }
-                });
-
-                // Cerrar menú al hacer clic en un enlace (útil para Single Page)
-                const links = navLinks.querySelectorAll('a');
-                links.forEach(link => {
-                    link.addEventListener('click', () => {
-                        navLinks.classList.remove('active');
-                        menuIcon.classList.remove('fa-times');
-                        menuIcon.classList.add('fa-bars');
-                    });
-                });
-
-                // Cerrar menú al hacer click fuera
-                document.addEventListener('click', function(event) {
-                    const isClickInsideMenu = navLinks.contains(event.target);
-                    const isClickOnToggle = mobileMenu.contains(event.target);
-
-                    if (!isClickInsideMenu && !isClickOnToggle && navLinks.classList.contains('active')) {
-                        navLinks.classList.remove('active');
-                        menuIcon.classList.remove('fa-times');
-                        menuIcon.classList.add('fa-bars');
-                    }
-                });
-            }
-
-            // Script para header scrolleado si no existe
-            const header = document.querySelector('header');
-            if (header) {
-                window.addEventListener('scroll', () => {
-                    if (window.scrollY > 50) {
-                        header.classList.add('scrolled');
-                    } else {
-                        header.classList.remove('scrolled');
-                    }
-                });
-            }
-        });
-    </script>
+    
     <!-- AOS Library and Initialization -->
-    <script defer src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            AOS.init({
-                duration: 800,
-                easing: 'ease-out-cubic',
-                once: true,
-                offset: 50,
-            });
-        });
-    </script>
         <div id="legalModal" class="modal" hidden aria-hidden="true">
         <div class="modal-content">
             <span class="close-btn" onclick="closeModal('legalModal')">&times;
@@ -350,12 +324,55 @@
             }
         }
     </script>
-<div class="whatsapp-wrapper">
-        <div class="whatsapp-label">¿Necesita ayuda?<span>Escríbanos</span></div>
+<script src="js/site-accessibility.js" defer></script>
+    <div class="whatsapp-wrapper">
+        <div class="whatsapp-label">¿Necesita asesoría?<span>Escríbanos por WhatsApp</span></div>
         <a href="https://wa.me/593990967952" target="_blank" class="whatsapp-float" aria-label="Chat en WhatsApp" rel="noopener noreferrer">
             <i aria-hidden="true" class="fab fa-whatsapp"></i>
         </a>
     </div>
+
+    <!-- Mobile Menu Toggle Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const navLinks = document.querySelector('.nav-links');
+            const menuIcon = mobileMenu ? mobileMenu.querySelector('i') : null;
+
+            function setMenuState(open) {
+                if (!mobileMenu || !navLinks) return;
+                navLinks.classList.toggle('active', open);
+                document.body.classList.toggle('mobile-nav-open', open);
+                mobileMenu.setAttribute('aria-expanded', String(open));
+                if (menuIcon) {
+                    menuIcon.classList.toggle('fa-times', open);
+                    menuIcon.classList.toggle('fa-bars', !open);
+                }
+            }
+
+            if (mobileMenu && navLinks) {
+                mobileMenu.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    setMenuState(!navLinks.classList.contains('active'));
+                });
+
+                navLinks.querySelectorAll('a').forEach(function (link) {
+                    link.addEventListener('click', function () { setMenuState(false); });
+                });
+
+                document.addEventListener('click', function (event) {
+                    if (
+                        navLinks.classList.contains('active') &&
+                        !navLinks.contains(event.target) &&
+                        !mobileMenu.contains(event.target)
+                    ) {
+                        setMenuState(false);
+                    }
+                });
+            }
+        });
+    </script>
+    <script src="js/llg-experience.js" defer></script>
     <script src="js/cursor-follower.js" defer></script>
     <script src="js/site-accessibility.js" defer></script>
 </body>

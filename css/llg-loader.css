@@ -1,0 +1,684 @@
+/* ==========================================================================
+   LISBOA LEGAL GROUP — Cinematic Premium Loading Animation
+   Prefijo exclusivo: llg-loader-
+   Sin dependencias externas. Optimizado para GPU (transform / opacity).
+   ========================================================================== */
+
+:root {
+    --llg-loader-navy: #07182C;
+    --llg-loader-blue: #102B49;
+    --llg-loader-gold: #C6A15B;
+    --llg-loader-gold-bright: #E5C98A;
+    --llg-loader-white: #FFFFFF;
+    --llg-loader-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+    --llg-loader-sans: "Golos Text", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --llg-loader-exit-ms: 760ms;
+}
+
+/* Estado base seguro: oculto si JS está desactivado o si ya se mostró en sesión */
+.llg-loader {
+    display: none;
+}
+
+html.llg-loader-lock,
+html.llg-loader-lock body {
+    overflow: hidden !important;
+}
+
+html.llg-loader-active .llg-loader {
+    position: fixed;
+    inset: 0;
+    z-index: 100000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    padding: clamp(20px, 4vw, 40px);
+    background-color: var(--llg-loader-navy);
+    color: var(--llg-loader-white);
+    font-family: var(--llg-loader-sans);
+    overflow: hidden;
+    isolation: isolate;
+    user-select: none;
+    -webkit-font-smoothing: antialiased;
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+    transition:
+        opacity var(--llg-loader-exit-ms) cubic-bezier(0.65, 0, 0.35, 1),
+        transform var(--llg-loader-exit-ms) cubic-bezier(0.65, 0, 0.35, 1),
+        visibility 0s linear var(--llg-loader-exit-ms);
+}
+
+/* ==========================================================================
+   ETAPA 1 — Fondo marino, textura arquitectónica sutil y luz dorada central
+   ========================================================================== */
+
+.llg-loader-backdrop {
+    position: absolute;
+    inset: 0;
+    z-index: -3;
+    background:
+        radial-gradient(circle at 50% 46%, rgba(16, 43, 73, 0.72) 0%, rgba(7, 24, 44, 0.96) 62%, #051222 100%);
+    pointer-events: none;
+}
+
+/* Textura arquitectónica geométrica extremadamente sutil */
+.llg-loader-architecture {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background-image:
+        linear-gradient(to right, rgba(198, 161, 91, 0.032) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(198, 161, 91, 0.032) 1px, transparent 1px);
+    background-size: 72px 72px;
+    background-position: center center;
+    -webkit-mask-image: radial-gradient(circle at 50% 48%, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.25) 58%, transparent 82%);
+    mask-image: radial-gradient(circle at 50% 48%, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.25) 58%, transparent 82%);
+    pointer-events: none;
+}
+
+/* Marco arquitectónico perimetral discreto con retícula en esquinas */
+.llg-loader-frame {
+    position: absolute;
+    inset: clamp(14px, 2.4vw, 28px);
+    z-index: -1;
+    border: 1px solid rgba(201, 164, 92, 0.14);
+    pointer-events: none;
+    opacity: 0;
+    animation: llg-loader-fade-in 1100ms ease-out 180ms forwards;
+}
+
+.llg-loader-frame::before,
+.llg-loader-frame::after {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-color: var(--llg-loader-gold-bright);
+    border-style: solid;
+}
+
+.llg-loader-frame::before {
+    top: -1px;
+    left: -1px;
+    border-width: 1.5px 0 0 1.5px;
+}
+
+.llg-loader-frame::after {
+    bottom: -1px;
+    right: -1px;
+    border-width: 0 1.5px 1.5px 0;
+}
+
+.llg-loader-skip {
+    position: absolute;
+    top: clamp(24px, 3.6vw, 44px);
+    right: clamp(24px, 3.6vw, 44px);
+    z-index: 4;
+    padding: 8px 16px;
+    border: 1px solid rgba(229, 201, 138, 0.28);
+    border-radius: 999px;
+    background: rgba(5, 18, 34, 0.55);
+    backdrop-filter: blur(10px);
+    color: rgba(255, 255, 255, 0.78);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: border-color 0.25s ease, color 0.25s ease, background-color 0.25s ease;
+}
+
+.llg-loader-skip:hover {
+    border-color: var(--llg-loader-gold-bright);
+    color: var(--llg-loader-gold-bright);
+    background: rgba(16, 43, 73, 0.72);
+}
+
+.llg-loader-meta-row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.llg-loader-pct {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.66rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    color: var(--llg-loader-gold-bright);
+}
+
+/* Luz dorada tenue que nace en el centro y se expande lentamente */
+.llg-loader-ambient {
+    position: absolute;
+    top: 46%;
+    left: 50%;
+    z-index: -1;
+    width: min(76vw, 640px);
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(229, 201, 138, 0.16) 0%,
+        rgba(198, 161, 91, 0.08) 34%,
+        rgba(16, 43, 73, 0.04) 58%,
+        transparent 74%
+    );
+    transform: translate(-50%, -50%) scale(0.42);
+    opacity: 0;
+    pointer-events: none;
+    will-change: transform, opacity;
+    animation:
+        llg-loader-ambient-expand 1500ms cubic-bezier(0.22, 1, 0.36, 1) 40ms forwards,
+        llg-loader-ambient-breathe 5.4s ease-in-out 1550ms infinite alternate;
+}
+
+/* ==========================================================================
+   CONTENEDOR CENTRAL
+   ========================================================================== */
+
+.llg-loader-stage {
+    position: relative;
+    width: min(92vw, 560px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition:
+        opacity 460ms cubic-bezier(0.4, 0, 0.2, 1),
+        transform 680ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ==========================================================================
+   ETAPA 2 Y 4 — Logotipo oficial + doble anillo circular de precisión
+   ========================================================================== */
+
+.llg-loader-emblem {
+    position: relative;
+    width: clamp(188px, 25vw, 236px);
+    height: clamp(188px, 25vw, 236px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Mecanismo circular minimalista: dos líneas doradas muy finas en sentidos opuestos */
+.llg-loader-rings {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    opacity: 0;
+    transform: scale(0.92);
+    animation: llg-loader-rings-in 1000ms cubic-bezier(0.22, 1, 0.36, 1) 160ms forwards;
+}
+
+.llg-loader-ring-outer {
+    transform-origin: 50% 50%;
+    will-change: transform;
+    animation: llg-loader-spin-cw 28s linear infinite;
+}
+
+.llg-loader-ring-inner {
+    transform-origin: 50% 50%;
+    will-change: transform;
+    animation: llg-loader-spin-ccw 22s linear infinite;
+}
+
+/* Envoltorio del logotipo original con barrido luminoso sobre su silueta */
+.llg-loader-logo-wrap {
+    position: relative;
+    width: clamp(114px, 15.5vw, 144px);
+    height: clamp(114px, 15.5vw, 144px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transform: scale(0.86);
+    will-change: transform, opacity;
+    animation: llg-loader-logo-in 880ms cubic-bezier(0.22, 1, 0.36, 1) 150ms forwards;
+}
+
+/* Iluminación dorada que recorre sutilmente el contorno real del logotipo */
+.llg-loader-logo-wrap::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(
+        112deg,
+        transparent 24%,
+        rgba(229, 201, 138, 0.0) 36%,
+        rgba(229, 201, 138, 0.62) 50%,
+        rgba(255, 255, 255, 0.38) 53%,
+        rgba(198, 161, 91, 0.0) 66%,
+        transparent 76%
+    );
+    background-size: 240% 100%;
+    background-position: 130% 0;
+    -webkit-mask-image: url("../logo-full.png");
+    -webkit-mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-image: url("../logo-full.png");
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mix-blend-mode: screen;
+    animation: llg-loader-logo-sheen 1650ms cubic-bezier(0.4, 0, 0.2, 1) 420ms forwards;
+}
+
+.llg-loader-logo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.42)) drop-shadow(0 0 18px rgba(198, 161, 91, 0.12));
+}
+
+/* ==========================================================================
+   ETAPA 3 — Revelación tipográfica vertical letra por letra
+   ========================================================================== */
+
+.llg-loader-brand {
+    margin-top: clamp(18px, 2.8vh, 26px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.llg-loader-title {
+    margin: 0;
+    font-family: var(--llg-loader-serif);
+    font-size: clamp(1.32rem, 3.1vw, 1.95rem);
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    line-height: 1.25;
+    color: var(--llg-loader-white);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 0.52em;
+    row-gap: 0.15em;
+    padding-left: 0.22em; /* Compensa visualmente el letter-spacing final */
+}
+
+.llg-loader-word {
+    display: inline-flex;
+    white-space: nowrap;
+}
+
+.llg-loader-char-mask {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: bottom;
+    padding-bottom: 0.04em;
+}
+
+.llg-loader-char {
+    display: inline-block;
+    opacity: 0;
+    transform: translate3d(0, 112%, 0);
+    will-change: transform, opacity;
+    animation: llg-loader-char-rise 620ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    animation-delay: calc(420ms + (var(--i, 0) * 24ms));
+}
+
+.llg-loader-subtitle {
+    margin: 10px 0 0;
+    font-family: var(--llg-loader-sans);
+    font-size: clamp(0.62rem, 1.35vw, 0.74rem);
+    font-weight: 500;
+    letter-spacing: 0.28em;
+    line-height: 1.6;
+    color: var(--llg-loader-gold-bright);
+    text-transform: uppercase;
+    padding-left: 0.28em;
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+    animation: llg-loader-subtle-up 640ms cubic-bezier(0.22, 1, 0.36, 1) 860ms forwards;
+}
+
+/* ==========================================================================
+   ETAPA 4 — Línea horizontal dorada desde el centro hacia los extremos
+   ========================================================================== */
+
+.llg-loader-divider {
+    width: min(220px, 56vw);
+    height: 1px;
+    margin-top: clamp(16px, 2.4vh, 22px);
+    background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(198, 161, 91, 0.65) 22%,
+        var(--llg-loader-gold-bright) 50%,
+        rgba(198, 161, 91, 0.65) 78%,
+        transparent 100%
+    );
+    transform: scaleX(0);
+    transform-origin: center center;
+    opacity: 0;
+    will-change: transform, opacity;
+    animation: llg-loader-line-draw 640ms cubic-bezier(0.22, 1, 0.36, 1) 960ms forwards;
+}
+
+/* ==========================================================================
+   ETAPA 5 — Indicador de carga horizontal elegante
+   ========================================================================== */
+
+.llg-loader-status {
+    width: min(280px, 72vw);
+    margin-top: clamp(20px, 3vh, 28px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+    transition: opacity 240ms ease, transform 240ms ease;
+    animation: llg-loader-subtle-up 540ms ease-out 1120ms forwards;
+}
+
+.llg-loader-bar-track {
+    position: relative;
+    width: 100%;
+    height: 2px;
+    border-radius: 999px;
+    background-color: var(--llg-loader-blue);
+    box-shadow: inset 0 0 0 1px rgba(198, 161, 91, 0.14);
+    overflow: hidden;
+}
+
+/* Modo indeterminado honesto mientras el navegador descarga recursos reales */
+.llg-loader-bar-fill {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(
+        90deg,
+        var(--llg-loader-gold) 0%,
+        var(--llg-loader-gold-bright) 50%,
+        var(--llg-loader-gold) 100%
+    );
+    box-shadow: 0 0 10px rgba(229, 201, 138, 0.48);
+    transform-origin: left center;
+    transform: translate3d(-65%, 0, 0) scaleX(0.38);
+    will-change: transform;
+    animation: llg-loader-bar-indeterminate 1.55s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+/* Al completar window.load: la barra llega limpiamente al 100% */
+.llg-loader.llg-loader-is-completing .llg-loader-bar-fill,
+.llg-loader.llg-loader-is-exiting .llg-loader-bar-fill {
+    animation: none;
+    transform: translate3d(0, 0, 0) scaleX(1);
+    transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.llg-loader-caption {
+    margin: 12px 0 0;
+    font-family: var(--llg-loader-sans);
+    font-size: 0.62rem;
+    font-weight: 500;
+    letter-spacing: 0.26em;
+    color: rgba(255, 255, 255, 0.66);
+    text-transform: uppercase;
+    padding-left: 0.26em;
+    animation: llg-loader-caption-pulse 2.4s ease-in-out 1300ms infinite alternate;
+}
+
+/* ==========================================================================
+   TRANSICIÓN DE SALIDA (600ms - 900ms)
+   ========================================================================== */
+
+/* Paso 2: El indicador desaparece suavemente */
+.llg-loader.llg-loader-status-fade .llg-loader-status,
+.llg-loader.llg-loader-is-exiting .llg-loader-status {
+    animation: none;
+    opacity: 0 !important;
+    transform: translate3d(0, 4px, 0) !important;
+}
+
+/* Paso 3 y 4: Logotipo y nombre reducen ligeramente su opacidad y la cortina se desvanece */
+.llg-loader.llg-loader-is-exiting .llg-loader-stage {
+    opacity: 0.36;
+    transform: translate3d(0, -6px, 0) scale(0.985);
+}
+
+html.llg-loader-active .llg-loader.llg-loader-is-exiting {
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(1.012);
+    pointer-events: none;
+}
+
+/* ==========================================================================
+   KEYFRAMES
+   ========================================================================== */
+
+@keyframes llg-loader-fade-in {
+    to { opacity: 1; }
+}
+
+@keyframes llg-loader-ambient-expand {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.42);
+    }
+    100% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
+
+@keyframes llg-loader-ambient-breathe {
+    0% {
+        opacity: 0.85;
+        transform: translate(-50%, -50%) scale(0.97);
+    }
+    100% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1.05);
+    }
+}
+
+@keyframes llg-loader-rings-in {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes llg-loader-spin-cw {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes llg-loader-spin-ccw {
+    from { transform: rotate(360deg); }
+    to { transform: rotate(0deg); }
+}
+
+@keyframes llg-loader-logo-in {
+    0% {
+        opacity: 0;
+        transform: scale(0.86);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes llg-loader-logo-sheen {
+    0% { background-position: 130% 0; }
+    100% { background-position: -40% 0; }
+}
+
+@keyframes llg-loader-char-rise {
+    0% {
+        opacity: 0;
+        transform: translate3d(0, 112%, 0);
+    }
+    100% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+@keyframes llg-loader-subtle-up {
+    0% {
+        opacity: 0;
+        transform: translate3d(0, 8px, 0);
+    }
+    100% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+@keyframes llg-loader-line-draw {
+    0% {
+        opacity: 0;
+        transform: scaleX(0);
+    }
+    35% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 1;
+        transform: scaleX(1);
+    }
+}
+
+@keyframes llg-loader-bar-indeterminate {
+    0% {
+        transform: translate3d(-55%, 0, 0) scaleX(0.32);
+    }
+    50% {
+        transform: translate3d(25%, 0, 0) scaleX(0.48);
+    }
+    100% {
+        transform: translate3d(105%, 0, 0) scaleX(0.32);
+    }
+}
+
+@keyframes llg-loader-caption-pulse {
+    0% { opacity: 0.52; }
+    100% { opacity: 0.88; }
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN (Tablets & Smartphones)
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    .llg-loader-architecture {
+        background-size: 56px 56px;
+    }
+
+    .llg-loader-emblem {
+        width: 184px;
+        height: 184px;
+    }
+
+    .llg-loader-logo-wrap {
+        width: 114px;
+        height: 114px;
+    }
+
+    .llg-loader-title {
+        letter-spacing: 0.17em;
+        padding-left: 0.17em;
+    }
+
+    .llg-loader-subtitle {
+        letter-spacing: 0.2em;
+        padding-left: 0.2em;
+        max-width: 320px;
+    }
+}
+
+@media (max-width: 420px) {
+    .llg-loader-emblem {
+        width: 164px;
+        height: 164px;
+    }
+
+    .llg-loader-logo-wrap {
+        width: 102px;
+        height: 102px;
+    }
+
+    .llg-loader-title {
+        font-size: 1.18rem;
+        letter-spacing: 0.14em;
+        padding-left: 0.14em;
+    }
+
+    .llg-loader-subtitle {
+        font-size: 0.57rem;
+        letter-spacing: 0.16em;
+        padding-left: 0.16em;
+    }
+
+    .llg-loader-caption {
+        font-size: 0.56rem;
+        letter-spacing: 0.2em;
+        padding-left: 0.2em;
+    }
+}
+
+/* ==========================================================================
+   ACCESIBILIDAD: prefers-reduced-motion
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    :root {
+        --llg-loader-exit-ms: 260ms;
+    }
+
+    .llg-loader-frame,
+    .llg-loader-ambient,
+    .llg-loader-rings,
+    .llg-loader-ring-outer,
+    .llg-loader-ring-inner,
+    .llg-loader-logo-wrap,
+    .llg-loader-logo-wrap::after,
+    .llg-loader-char,
+    .llg-loader-subtitle,
+    .llg-loader-divider,
+    .llg-loader-status,
+    .llg-loader-caption {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+    .llg-loader-ambient {
+        transform: translate(-50%, -50%) scale(1) !important;
+    }
+
+    .llg-loader-logo-wrap::after {
+        display: none;
+    }
+
+    .llg-loader-bar-fill {
+        animation: none !important;
+        transform: translate3d(0, 0, 0) scaleX(0.6) !important;
+    }
+
+    .llg-loader.llg-loader-is-completing .llg-loader-bar-fill,
+    .llg-loader.llg-loader-is-exiting .llg-loader-bar-fill {
+        transform: translate3d(0, 0, 0) scaleX(1) !important;
+    }
+}

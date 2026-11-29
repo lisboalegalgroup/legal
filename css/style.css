@@ -1138,22 +1138,8 @@
             }
         }
 
-        /* --- ANIMACIÓN DE REBOTE PARA ICONOS (ANTIGRAVITY) --- */
-        @keyframes icon-bounce {
-            0%, 100% { transform: translateY(0); }
-            40% { transform: translateY(-10px); }
-            60% { transform: translateY(-5px); }
-        }
-
-        i:hover,
-        a:hover i,
-        .btn:hover i,
-        .service-card:hover i,
-        .sub-service-card:hover i,
-        .whatsapp-float:hover i {
-            animation: icon-bounce 0.5s ease-in-out;
-            display: inline-block;
-        }
+        /* --- TRANSICIÓN SUTIL DE ICONOS --- */
+        a:hover i.fa-arrow-right, .btn:hover i.fa-arrow-right { transform: translateX(4px); display: inline-block; transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
 /* --- SUBPAGE SPECIFIC STYLES --- */
 .area-hero {
     background: linear-gradient(rgba(5, 20, 42, 0.85), rgba(5, 20, 42, 0.85)), url('../oficina-aerea.webp');
@@ -1862,37 +1848,54 @@ textarea:focus-visible,
     }
 }
 
-/* --- CUSTOM CURSOR FOLLOWER --- */
+/* --- ARCHITECTURAL CUSTOM CURSOR FOLLOWER --- */
 .custom-cursor-dot {
     position: fixed;
     top: 0;
     left: 0;
     pointer-events: none;
-    border-radius: 50%;
+    border-radius: 999px;
     z-index: 999999;
     opacity: 0;
-    transition: opacity 0.3s ease, width 0.3s ease, height 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     will-change: transform;
     width: 8px;
     height: 8px;
-    background-color: #3b82f6; /* Modern electric blue */
-    box-shadow: 0 0 10px rgba(59, 130, 246, 0.8), 0 0 20px rgba(59, 130, 246, 0.4);
+    background-color: #c9a45c;
+    border: 1px solid rgba(230, 201, 138, 0.45);
+    box-shadow: 0 0 12px rgba(201, 164, 92, 0.45);
+    transition: opacity 0.25s ease, width 0.32s cubic-bezier(0.16, 1, 0.3, 1), height 0.32s cubic-bezier(0.16, 1, 0.3, 1), padding 0.32s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
 }
-
-/* Visible state */
-.custom-cursor-dot.visible {
-    opacity: 1;
+.custom-cursor-label {
+    font-family: "JetBrains Mono", "Golos Text", monospace;
+    font-size: 0.60rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #030b17;
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity 0.2s ease;
 }
-
-/* Hovering interactive elements */
+.custom-cursor-dot.visible { opacity: 1; }
 .custom-cursor-dot.hovering {
-    width: 6px;
-    height: 6px;
-    background-color: #60a5fa; /* Lighter blue */
-    box-shadow: 0 0 15px rgba(96, 165, 250, 1), 0 0 30px rgba(96, 165, 250, 0.6);
+    width: 28px;
+    height: 28px;
+    background-color: rgba(201, 164, 92, 0.14);
+    border-color: rgba(230, 201, 138, 0.85);
+    box-shadow: 0 0 18px rgba(201, 164, 92, 0.25);
 }
-
-
+.custom-cursor-dot.is-pill {
+    width: auto;
+    height: 30px;
+    padding: 0 14px;
+    background-color: #f6f1e5;
+    border-color: #e6c98a;
+    box-shadow: 0 10px 26px rgba(3, 11, 23, 0.35);
+}
+.custom-cursor-dot.is-pill .custom-cursor-label { opacity: 1; }
 /* --- STATS COUNTER --- */
 .stats-counter-container {
     margin-top: 80px;
@@ -1970,4 +1973,7 @@ textarea:focus-visible,
     }
 }
 
+
+
+@media (max-width: 1024px), (hover: none), (pointer: coarse) { .custom-cursor-dot { display: none !important; } }
 
