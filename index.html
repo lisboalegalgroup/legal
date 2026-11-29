@@ -26,80 +26,113 @@
 
     <!-- Schema.org JSON-LD Structured Data -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "WebSite",
+      "@id": "https://lisboalegalgroup.github.io/legal/#website",
+      "url": "https://lisboalegalgroup.github.io/legal/",
+      "name": "Lisboa Legal Group",
+      "alternateName": "Lisboa Legal",
+      "publisher": {
+        "@id": "https://lisboalegalgroup.github.io/legal/#organization"
+      },
+      "inLanguage": "es-EC"
+    },
+    {
+      "@type": "LegalService",
+      "@id": "https://lisboalegalgroup.github.io/legal/#organization",
+      "name": "Lisboa Legal Group",
+      "alternateName": "Estudio Jurídico Lisboa Legal Group",
+      "url": "https://lisboalegalgroup.github.io/legal/",
+      "logo": "https://lisboalegalgroup.github.io/legal/logo-full.png",
+      "image": "https://lisboalegalgroup.github.io/legal/derecho-procesal-hero.webp",
+      "description": "Estudio Jurídico en Guayaquil, Ecuador especializado en derecho penal, laboral, civil, de familia, societario, consultoría tributaria y asesoría legal estratégica.",
+      "telephone": "+593990967952",
+      "email": "lisboalegalgroup@gmail.com",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "José Vélez Villamar 220 entre Chile y Chimborazo, Edificio Finansa",
+        "addressLocality": "Guayaquil",
+        "addressRegion": "Guayas",
+        "postalCode": "090307",
+        "addressCountry": "EC"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -2.1920231,
+        "longitude": -79.8826436
+      },
+      "openingHoursSpecification": [
         {
-          "@type": "WebSite",
-          "@id": "https://lisboalegalgroup.github.io/legal/#website",
-          "url": "https://lisboalegalgroup.github.io/legal/",
-          "name": "Lisboa Legal Group",
-          "alternateName": "Lisboa Legal",
-          "publisher": {
-            "@id": "https://lisboalegalgroup.github.io/legal/#organization"
-          },
-          "inLanguage": "es"
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "17:30"
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=61581507116446",
+        "https://www.instagram.com/lisboalegalgroup/",
+        "https://www.linkedin.com/company/lisboa-legal-group/"
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Guayaquil"
         },
         {
-          "@type": ["LegalService", "Attorney"],
-          "@id": "https://lisboalegalgroup.github.io/legal/#organization",
-          "name": "Lisboa Legal Group",
-          "alternateName": "Estudio Jurídico Lisboa Legal Group",
-          "url": "https://lisboalegalgroup.github.io/legal/",
-          "logo": "https://lisboalegalgroup.github.io/legal/logo-full.png",
-          "image": "https://lisboalegalgroup.github.io/legal/derecho-procesal-hero.webp",
-          "description": "Estudio Jurídico en Guayaquil, Ecuador especializado en derecho penal, laboral, civil, de familia, corporativo, consultoría tributaria y asesoría legal estratégica.",
-          "telephone": "+593990967952",
-          "email": "lisboalegalgroup@gmail.com",
-          "priceRange": "$$",
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Guayaquil",
-            "addressRegion": "Guayas",
-            "addressCountry": "EC"
-          },
-          "areaServed": [
-            {
-              "@type": "City",
-              "name": "Guayaquil"
-            },
-            {
-              "@type": "Country",
-              "name": "Ecuador"
-            }
-          ],
-          "knowsAbout": [
-            "Derecho Penal",
-            "Derecho Laboral",
-            "Derecho de Familia",
-            "Derecho Civil",
-            "Derecho Societario",
-            "Consultoría Tributaria",
-            "Compliance Legal"
-          ],
-          "employee": [
-            {
-              "@type": "Person",
-              "name": "Abg. Daniel Espinoza",
-              "jobTitle": "Socio fundador / Abogado",
-              "url": "https://lisboalegalgroup.github.io/legal/daniel-espinoza.html"
-            },
-            {
-              "@type": "Person",
-              "name": "Abg. Karol Carvajal",
-              "jobTitle": "Socia / Abogada",
-              "url": "https://lisboalegalgroup.github.io/legal/karol-carvajal.html"
-            },
-            {
-              "@type": "Person",
-              "name": "Abg. Gustavo San Andrés",
-              "jobTitle": "Socio / Abogado",
-              "url": "https://lisboalegalgroup.github.io/legal/gustavo-san-andres.html"
-            }
-          ]
+          "@type": "Country",
+          "name": "Ecuador"
+        }
+      ],
+      "knowsAbout": [
+        "Derecho Penal",
+        "Derecho Laboral",
+        "Derecho de Familia",
+        "Derecho Civil",
+        "Derecho Societario",
+        "Derecho Administrativo",
+        "Derecho Constitucional",
+        "Derecho Procesal",
+        "Herencias y Sucesiones",
+        "Consultoría Tributaria",
+        "Compliance Legal"
+      ],
+      "employee": [
+        {
+          "@type": "Person",
+          "@id": "https://lisboalegalgroup.github.io/legal/daniel-espinoza.html/#person",
+          "name": "Abg. Daniel Espinoza",
+          "jobTitle": "Socio fundador / Abogado",
+          "url": "https://lisboalegalgroup.github.io/legal/daniel-espinoza.html"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://lisboalegalgroup.github.io/legal/karol-carvajal.html/#person",
+          "name": "Abg. Karol Carvajal",
+          "jobTitle": "Socia / Abogada",
+          "url": "https://lisboalegalgroup.github.io/legal/karol-carvajal.html"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://lisboalegalgroup.github.io/legal/gustavo-san-andres.html/#person",
+          "name": "Abg. Gustavo San Andrés",
+          "jobTitle": "Socio / Abogado",
+          "url": "https://lisboalegalgroup.github.io/legal/gustavo-san-andres.html"
         }
       ]
     }
+  ]
+}
     </script>
 
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -737,7 +770,7 @@
                         “Cada asunto exige escucha, análisis riguroso y una estrategia comprensible para el cliente. Nuestro compromiso es informar con claridad, anticipar riesgos y actuar con responsabilidad profesional.”
                     </blockquote>
                     <div class="pledge-signature">
-                        <h4>Principio de trabajo</h4>
+                        <h3>Principio de trabajo</h3>
                         <span>Lisboa Legal Group · Guayaquil, Ecuador</span>
                     </div>
                 </div>
@@ -913,7 +946,7 @@
                 <div class="footer-social">
                     <a href="https://www.facebook.com/profile.php?id=61581507116446" target="_blank" aria-label="Facebook" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-facebook-f"></i></a>
                     <a href="https://www.instagram.com/lisboalegalgroup/" target="_blank" aria-label="Instagram" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-instagram"></i></a>
-                    <a href="https://www.linkedin.com/company/lisboa-legal-group/?viewAsMember=true" target="_blank" aria-label="LinkedIn" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.linkedin.com/company/lisboa-legal-group/" target="_blank" aria-label="LinkedIn" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
                     <a href="https://wa.me/593990967952" target="_blank" aria-label="WhatsApp" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-whatsapp"></i></a>
                 </div>
 

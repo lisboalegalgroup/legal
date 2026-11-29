@@ -24,53 +24,78 @@
 
     <!-- Schema.org JSON-LD Structured Data -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "WebApplication",
+      "@id": "https://lisboalegalgroup.github.io/legal/calculadora-plazos.html/#webapp",
+      "url": "https://lisboalegalgroup.github.io/legal/calculadora-plazos.html",
+      "name": "Calculadora de Plazos Procesales Ecuador (COGEP / COIP)",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript. Requires HTML5.",
+      "description": "Calculadora legal en línea para determinar términos y plazos en días hábiles o calendario conforme al COGEP y legislación ecuatoriana.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@type": "LegalService",
+        "name": "Lisboa Legal Group",
+        "url": "https://lisboalegalgroup.github.io/legal/",
+        "@id": "https://lisboalegalgroup.github.io/legal/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lisboalegalgroup.github.io/legal/calculadora-plazos.html/#faq",
+      "mainEntity": [
         {
-          "@type": "WebApplication",
-          "@id": "https://lisboalegalgroup.github.io/legal/calculadora-plazos.html/#webapp",
-          "url": "https://lisboalegalgroup.github.io/legal/calculadora-plazos.html",
-          "name": "Calculadora de Plazos Procesales Ecuador (COGEP / COIP)",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "All",
-          "browserRequirements": "Requires JavaScript. Requires HTML5.",
-          "description": "Calculadora legal en línea para determinar términos y plazos en días hábiles o calendario conforme al COGEP y legislación ecuatoriana.",
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "USD"
-          },
-          "publisher": {
-            "@type": "LegalService",
-            "name": "Lisboa Legal Group",
-            "url": "https://lisboalegalgroup.github.io/legal/"
+          "@type": "Question",
+          "name": "¿Cómo se computan los términos procesales en Ecuador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Conforme al COGEP, los términos se cuentan únicamente en días hábiles (excluyendo sábados, domingos y feriados oficiales), a partir del día hábil siguiente a la notificación."
           }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://lisboalegalgroup.github.io/legal/calculadora-plazos.html/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "¿Cómo se computan los términos procesales en Ecuador?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Conforme al COGEP, los términos se cuentan únicamente en días hábiles (excluyendo sábados, domingos y feriados oficiales), a partir del día hábil siguiente a la notificación."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "¿Qué ocurre si el término vence en día inhábil?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Si el último día de un término o plazo legal es inhábil o feriado, el vencimiento se traslada automáticamente al primer día hábil siguiente."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "¿Qué ocurre si el término vence en día inhábil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Si el último día de un término o plazo legal es inhábil o feriado, el vencimiento se traslada automáticamente al primer día hábil siguiente."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://lisboalegalgroup.github.io/legal/calculadora-plazos.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://lisboalegalgroup.github.io/legal/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Herramientas Legales",
+          "item": "https://lisboalegalgroup.github.io/legal/herramientas-legales.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Calculadora de Plazos Procesales",
+          "item": "https://lisboalegalgroup.github.io/legal/calculadora-plazos.html"
         }
       ]
     }
+  ]
+}
     </script>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -1361,14 +1386,7 @@
 
     <!-- SEO Site Name Configuration -->
     <meta property="og:site_name" content="Lisboa Legal Group">
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Lisboa Legal Group",
-      "url": "https://lisboalegalgroup.github.io/"
-    }
-    </script>
+    
     <link rel="apple-touch-icon" href="https://lisboalegalgroup.github.io/legal/apple-touch-icon.png">
     <link rel="shortcut icon" href="favicon.png">
 
@@ -1632,7 +1650,36 @@ body{font-family:'Golos Text', sans-serif;background:var(--paper);color:var(--in
     <div class="cards" id="cards-container"></div>
   </section>
 </div>
-</main>
+
+    <section class="llg-seo-related" aria-label="Enlaces relacionados">
+        <div class="container">
+            <h2 class="llg-related-heading">Asesoría en Litigación Procesal y herramientas relacionadas</h2>
+            <div class="llg-related-grid">
+                    <a class="llg-related-card" href="derecho-procesal.html">
+                        <span class="llg-related-title">Derecho Procesal (COGEP)</span>
+                        <span class="llg-related-desc">Estrategia procesal, audiencias, apelaciones y casación en Ecuador.</span>
+                    </a>
+                    <a class="llg-related-card" href="derecho-civil.html">
+                        <span class="llg-related-title">Derecho Civil y Contratos</span>
+                        <span class="llg-related-desc">Litigios civiles, juicios ejecutivos y protección patrimonial.</span>
+                    </a>
+                    <a class="llg-related-card" href="derecho-penal.html">
+                        <span class="llg-related-title">Derecho Penal (COIP)</span>
+                        <span class="llg-related-desc">Defensa penal técnica en todas las etapas del proceso.</span>
+                    </a>
+                    <a class="llg-related-card" href="daniel-espinoza.html">
+                        <span class="llg-related-title">Abg. Daniel Espinoza — Socio Fundador</span>
+                        <span class="llg-related-desc">Lidera la estrategia legal y litigación compleja en Guayaquil.</span>
+                    </a>
+                    <a class="llg-related-card" href="herramientas-legales.html">
+                        <span class="llg-related-title">Todas las Herramientas Legales</span>
+                        <span class="llg-related-desc">Acceda a las demás calculadoras jurídicas de Lisboa Legal Group.</span>
+                    </a>
+            </div>
+        </div>
+    </section>
+
+        </main>
         <div class="c-footer" style="max-width:1140px;margin:2rem auto 0;padding:1.25rem;border-top:1px solid rgba(8,24,46,.14);font-size:12px;text-align:center;"><strong>Lisboa Legal Group</strong> · Cálculo orientativo. <a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a></div>
     </div>
 </section>
@@ -2006,7 +2053,7 @@ filtrar();
                 <div class="footer-social">
                     <a href="https://www.facebook.com/profile.php?id=61581507116446" target="_blank" aria-label="Facebook" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-facebook-f"></i></a>
                     <a href="https://www.instagram.com/lisboalegalgroup/" target="_blank" aria-label="Instagram" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-instagram"></i></a>
-                    <a href="https://www.linkedin.com/company/lisboa-legal-group/?viewAsMember=true" target="_blank" aria-label="LinkedIn" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.linkedin.com/company/lisboa-legal-group/" target="_blank" aria-label="LinkedIn" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
                     <a href="https://wa.me/593990967952" target="_blank" aria-label="WhatsApp" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-whatsapp"></i></a>
                 </div>
 

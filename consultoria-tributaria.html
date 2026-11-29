@@ -31,12 +31,59 @@
     <!-- SEO Site Name Configuration -->
     <meta property="og:site_name" content="Lisboa Legal Group">
 <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Lisboa Legal Group",
-      "url": "https://lisboalegalgroup.github.io/"
+      "@type": "Service",
+      "@id": "https://lisboalegalgroup.github.io/legal/consultoria-tributaria.html#service",
+      "url": "https://lisboalegalgroup.github.io/legal/consultoria-tributaria.html",
+      "name": "Consultoría y Asesoría Tributaria en Guayaquil, Ecuador",
+      "serviceType": "Consultoría Tributaria",
+      "description": "Planificación fiscal, defensa ante el SRI, reclamos administrativos, impugnaciones tributarias y cumplimiento contable-fiscal en Guayaquil y Ecuador.",
+      "provider": {
+        "@type": "LegalService",
+        "@id": "https://lisboalegalgroup.github.io/legal/#organization",
+        "name": "Lisboa Legal Group",
+        "url": "https://lisboalegalgroup.github.io/legal/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Guayaquil"
+        },
+        {
+          "@type": "Country",
+          "name": "Ecuador"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://lisboalegalgroup.github.io/legal/consultoria-tributaria.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://lisboalegalgroup.github.io/legal/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Áreas de Práctica",
+          "item": "https://lisboalegalgroup.github.io/legal/areas-de-practica.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Consultoría Tributaria",
+          "item": "https://lisboalegalgroup.github.io/legal/consultoria-tributaria.html"
+        }
+      ]
     }
+  ]
+}
     </script>
     <link rel="apple-touch-icon" href="https://lisboalegalgroup.github.io/legal/apple-touch-icon.png">
     <link rel="shortcut icon" href="favicon.png">
@@ -127,7 +174,7 @@
                             <img loading="lazy" src="img_consultoria-tributaria_1.webp" alt="Contabilidad General" class="sub-service-img" width="1024" height="1024" decoding="async">
                         </div>
                         <div class="sub-service-content">
-                            <h4>Contabilidad General</h4>
+                            <h3>Contabilidad General</h3>
                             <p>Procesamiento integral contable y balances ajustados al marco legal.</p>
                         </div>
                     </div>
@@ -136,7 +183,7 @@
                             <img loading="lazy" src="img_consultoria-tributaria_2.webp" alt="Declaraciones" class="sub-service-img" width="1024" height="1024" decoding="async">
                         </div>
                         <div class="sub-service-content">
-                            <h4>Declaraciones</h4>
+                            <h3>Declaraciones</h3>
                             <p>Elaboración, revisión y presentación oportuna de impuestos (IVA, Renta, Retenciones, etc.).</p>
                         </div>
                     </div>
@@ -145,7 +192,7 @@
                             <img loading="lazy" src="img_consultoria-tributaria_3.webp" alt="Portal I.E.S.S" class="sub-service-img" width="1024" height="1024" decoding="async">
                         </div>
                         <div class="sub-service-content">
-                            <h4>Portal I.E.S.S</h4>
+                            <h3>Portal I.E.S.S</h3>
                             <p>Gestión, afiliaciones, planillas y control del portal del Instituto Ecuatoriano de Seguridad Social.</p>
                         </div>
                     </div>
@@ -154,7 +201,7 @@
                             <img loading="lazy" src="img_consultoria-tributaria_4.webp" alt="Superintendencia de Compañías" class="sub-service-img" width="1024" height="1024" decoding="async">
                         </div>
                         <div class="sub-service-content">
-                            <h4>Super de Compañías</h4>
+                            <h3>Super de Compañías</h3>
                             <p>Informes anuales, transferencias de acciones, estados financieros y balances.</p>
                         </div>
                     </div>
@@ -163,7 +210,7 @@
                             <img loading="lazy" src="img_consultoria-tributaria_5.webp" alt="Relaciones Laborales" class="sub-service-img" width="1024" height="1024" decoding="async">
                         </div>
                         <div class="sub-service-content">
-                            <h4>Relaciones Laborales</h4>
+                            <h3>Relaciones Laborales</h3>
                             <p>Contratos, actas de finiquito y regulaciones laborales ante el Ministerio de Trabajo.</p>
                         </div>
                     </div>
@@ -172,7 +219,7 @@
                             <img loading="lazy" src="img_consultoria-tributaria_6.webp" alt="Devolución de Impuestos" class="sub-service-img" width="1024" height="1024" decoding="async">
                         </div>
                         <div class="sub-service-content">
-                            <h4>Devolución de Impuestos</h4>
+                            <h3>Devolución de Impuestos</h3>
                             <p>Trámites de recuperación fiscal, retenciones en la fuente, IVA o pagos indebidos.</p>
                         </div>
                     </div>
@@ -199,11 +246,26 @@
                     <li><a href="herencias-y-sucesiones.html">Sucesiones</a></li>
                     <li><a href="derecho-laboral.html">Derecho Laboral</a></li>
                     <li><a href="derecho-societario.html">Derecho Societario</a></li>
+                    <li><a href="derecho-procesal.html">Derecho Procesal (COGEP)</a></li>
+                    <li><a href="consultoria-tributaria.html" class="active">Consultoría Tributaria</a></li>
                 </ul>
                 <h3 style="margin-top: 30px;">Servicios Complementarios</h3>
                 <ul class="services-menu">
                     <li><a href="consultoria-tributaria.html" class="active">Consultoría Tributaria</a></li>
                 </ul>
+            
+                <div class="sidebar-subblock">
+                    <h3>Socio Especialista</h3>
+                    <ul class="services-menu">
+                    <li><a href="gustavo-san-andres.html">Abg. Gustavo San Andrés — Abogado Socio</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-subblock">
+                    <h3>Herramientas Relacionadas</h3>
+                    <ul class="services-menu">
+                    <li><a href="herramientas-legales.html">Ver todas las Herramientas Legales</a></li>
+                    </ul>
+                </div>
             </aside>
         </div>
     </section>
@@ -266,7 +328,7 @@
                 <div class="footer-social">
                     <a href="https://www.facebook.com/profile.php?id=61581507116446" target="_blank" aria-label="Facebook" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-facebook-f"></i></a>
                     <a href="https://www.instagram.com/lisboalegalgroup/" target="_blank" aria-label="Instagram" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-instagram"></i></a>
-                    <a href="https://www.linkedin.com/company/lisboa-legal-group/?viewAsMember=true" target="_blank" aria-label="LinkedIn" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.linkedin.com/company/lisboa-legal-group/" target="_blank" aria-label="LinkedIn" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
                     <a href="https://wa.me/593990967952" target="_blank" aria-label="WhatsApp" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-whatsapp"></i></a>
                 </div>
 

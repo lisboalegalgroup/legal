@@ -32,8 +32,10 @@
 
     <!-- Schema.org JSON-LD Person (E-E-A-T) -->
 <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
       "@type": "Person",
       "@id": "https://lisboalegalgroup.github.io/legal/daniel-espinoza.html/#person",
       "name": "Daniel Espinoza",
@@ -41,7 +43,8 @@
       "worksFor": {
         "@type": "LegalService",
         "name": "Lisboa Legal Group",
-        "url": "https://lisboalegalgroup.github.io/legal/"
+        "url": "https://lisboalegalgroup.github.io/legal/",
+        "@id": "https://lisboalegalgroup.github.io/legal/#organization"
       },
       "url": "https://lisboalegalgroup.github.io/legal/daniel-espinoza.html",
       "image": "https://lisboalegalgroup.github.io/legal/Daniel%20Modelo.webp",
@@ -57,7 +60,33 @@
         "addressLocality": "Guayaquil",
         "addressCountry": "EC"
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://lisboalegalgroup.github.io/legal/daniel-espinoza.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://lisboalegalgroup.github.io/legal/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Equipo",
+          "item": "https://lisboalegalgroup.github.io/legal/#equipo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Daniel Espinoza",
+          "item": "https://lisboalegalgroup.github.io/legal/daniel-espinoza.html"
+        }
+      ]
     }
+  ]
+}
     </script>
     <link rel="apple-touch-icon" href="https://lisboalegalgroup.github.io/legal/apple-touch-icon.png">
     <link rel="shortcut icon" href="favicon.png">
@@ -207,6 +236,31 @@
     </section>
 
     <!-- TABS JAVASCRIPT -->
+        
+    <section class="llg-seo-related" aria-label="Enlaces relacionados">
+        <div class="container">
+            <h2 class="llg-related-heading">Áreas de práctica y herramientas relacionadas</h2>
+            <div class="llg-related-grid">
+                    <a class="llg-related-card" href="derecho-penal.html">
+                        <span class="llg-related-title">Derecho Penal</span>
+                        <span class="llg-related-desc">Defensa técnica y litigación penal estratégica.</span>
+                    </a>
+                    <a class="llg-related-card" href="derecho-constitucional.html">
+                        <span class="llg-related-title">Derecho Constitucional</span>
+                        <span class="llg-related-desc">Acciones de protección y garantías jurisdiccionales.</span>
+                    </a>
+                    <a class="llg-related-card" href="derecho-procesal.html">
+                        <span class="llg-related-title">Derecho Procesal (COGEP)</span>
+                        <span class="llg-related-desc">Estrategia procesal y patrocinio en litigios complejos.</span>
+                    </a>
+                    <a class="llg-related-card" href="calculadora-plazos.html">
+                        <span class="llg-related-title">Calculadora de Plazos Procesales</span>
+                        <span class="llg-related-desc">Referencia de términos y plazos judiciales en Ecuador.</span>
+                    </a>
+            </div>
+        </div>
+    </section>
+
         </main>
 
     <script>
@@ -281,7 +335,7 @@
                 <div class="footer-social">
                     <a href="https://www.facebook.com/profile.php?id=61581507116446" target="_blank" aria-label="Facebook" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-facebook-f"></i></a>
                     <a href="https://www.instagram.com/lisboalegalgroup/" target="_blank" aria-label="Instagram" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-instagram"></i></a>
-                    <a href="https://www.linkedin.com/company/lisboa-legal-group/?viewAsMember=true" target="_blank" aria-label="LinkedIn" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.linkedin.com/company/lisboa-legal-group/" target="_blank" aria-label="LinkedIn" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
                     <a href="https://wa.me/593990967952" target="_blank" aria-label="WhatsApp" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-whatsapp"></i></a>
                 </div>
 

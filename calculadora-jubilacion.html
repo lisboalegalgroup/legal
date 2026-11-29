@@ -34,53 +34,78 @@
 
     <!-- Schema.org JSON-LD Structured Data -->
 <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "WebApplication",
+      "@id": "https://lisboalegalgroup.github.io/legal/calculadora-jubilacion.html/#webapp",
+      "url": "https://lisboalegalgroup.github.io/legal/calculadora-jubilacion.html",
+      "name": "Calculadora de Jubilación Patronal e IESS Ecuador",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript. Requires HTML5.",
+      "description": "Calculadora referencial gratuita para la estimación de pensión por jubilación patronal y del IESS conforme a la legislación laboral ecuatoriana.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@type": "LegalService",
+        "name": "Lisboa Legal Group",
+        "url": "https://lisboalegalgroup.github.io/legal/",
+        "@id": "https://lisboalegalgroup.github.io/legal/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lisboalegalgroup.github.io/legal/calculadora-jubilacion.html/#faq",
+      "mainEntity": [
         {
-          "@type": "WebApplication",
-          "@id": "https://lisboalegalgroup.github.io/legal/calculadora-jubilacion.html/#webapp",
-          "url": "https://lisboalegalgroup.github.io/legal/calculadora-jubilacion.html",
-          "name": "Calculadora de Jubilación Patronal e IESS Ecuador",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "All",
-          "browserRequirements": "Requires JavaScript. Requires HTML5.",
-          "description": "Calculadora referencial gratuita para la estimación de pensión por jubilación patronal y del IESS conforme a la legislación laboral ecuatoriana.",
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "USD"
-          },
-          "publisher": {
-            "@type": "LegalService",
-            "name": "Lisboa Legal Group",
-            "url": "https://lisboalegalgroup.github.io/legal/"
+          "@type": "Question",
+          "name": "¿Quiénes tienen derecho a la Jubilación Patronal en Ecuador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Conforme al Art. 216 del Código del Trabajo, tienen derecho los trabajadores con 25 años o más de servicio continuo o interrumpido para el mismo empleador, o proporcional si fueron despedidos entre los 20 y 25 años."
           }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://lisboalegalgroup.github.io/legal/calculadora-jubilacion.html/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "¿Quiénes tienen derecho a la Jubilación Patronal en Ecuador?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Conforme al Art. 216 del Código del Trabajo, tienen derecho los trabajadores con 25 años o más de servicio continuo o interrumpido para el mismo empleador, o proporcional si fueron despedidos entre los 20 y 25 años."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "¿Es compatible la jubilación patronal con la pensión del IESS?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Sí, la jubilación patronal es un derecho laboral independiente fijado en el Código del Trabajo y es acumulable con la pensión de vejez otorgada por el IESS."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "¿Es compatible la jubilación patronal con la pensión del IESS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, la jubilación patronal es un derecho laboral independiente fijado en el Código del Trabajo y es acumulable con la pensión de vejez otorgada por el IESS."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://lisboalegalgroup.github.io/legal/calculadora-jubilacion.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://lisboalegalgroup.github.io/legal/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Herramientas Legales",
+          "item": "https://lisboalegalgroup.github.io/legal/herramientas-legales.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Calculadora de Jubilación",
+          "item": "https://lisboalegalgroup.github.io/legal/calculadora-jubilacion.html"
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Open Graph Tags -->
@@ -102,11 +127,11 @@
 input, select { font-size: 16px !important; }
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:1rem}.chip{font-size:10px;font-family:'DM Mono',monospace;padding:3px 8px;border:1px solid rgba(255,255,255,.15);border-radius:2px;color:rgba(255,255,255,.55)}.chip.gold{border-color:rgba(212,164,58,.5);color:var(--gold2);background:rgba(184,139,43,.15)}
 .tabs-bar{background:#fff;border-bottom:2px solid var(--paper3);position:sticky;top:70px;z-index:100;box-shadow:0 2px 8px rgba(13,17,23,.06)}.tabs-inner{max-width:1120px;margin:0 auto;display:flex;overflow-x:auto}.tab{padding:.875rem 1.35rem;font-size:14px;font-weight:600;cursor:pointer;border:none;background:transparent;color:var(--ink3);border-bottom:3px solid transparent;margin-bottom:-2px;transition:.15s;white-space:nowrap;font-family:'DM Sans'}.tab:hover{color:var(--ink);background:var(--paper)}.tab.active{color:var(--gold);border-bottom-color:var(--gold)}
-.main{max-width:1120px;margin:0 auto;padding:2rem 1.25rem}.grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:1.4rem;align-items:start}.grid > div{min-width:0}.card{background:#fff;border:1px solid var(--paper3);border-radius:10px;padding:1.2rem;box-shadow:var(--sh);margin-bottom:1rem}.card-title{display:flex;align-items:center;gap:8px;margin-bottom:1rem;padding-bottom:.75rem;border-bottom:1px solid var(--paper3)}.card-title h3{font-size:14px;font-weight:700;color:var(--ink);font-family: 'DM Sans', sans-serif;}.card-title small{font-size:10px;font-family:'DM Mono';color:rgba(13,17,23,.45);margin-left:auto;background:var(--paper2);padding:2px 7px;border-radius:2px}
+.main{max-width:1120px;margin:0 auto;padding:2rem 1.25rem}.grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:1.4rem;align-items:start}.grid > div{min-width:0}.card{background:#fff;border:1px solid var(--paper3);border-radius:10px;padding:1.2rem;box-shadow:var(--sh);margin-bottom:1rem}.card-title{display:flex;align-items:center;gap:8px;margin-bottom:1rem;padding-bottom:.75rem;border-bottom:1px solid var(--paper3)}.card-title h2,.card-title h3{font-size:14px;font-weight:700;color:var(--ink);font-family: 'DM Sans', sans-serif;}.card-title small{font-size:10px;font-family:'DM Mono';color:rgba(13,17,23,.45);margin-left:auto;background:var(--paper2);padding:2px 7px;border-radius:2px}
 .f{display:flex;flex-direction:column;gap:4px;margin-bottom:.85rem}.f label{font-size:12px;font-weight:700;color:var(--ink3);font-family: 'DM Sans', sans-serif;}.nr{font-size:10px;font-family:'DM Mono';color:rgba(13,17,23,.42)}.f input,.f select{height:38px;padding:0 10px;border:1px solid var(--paper3);border-radius:5px;background:#fff;font-family:'DM Sans';font-size:16px;color:var(--ink);width:100%;transition:.15s}.f input:focus,.f select:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(184,139,43,.1)}.hint{font-size:11px;color:rgba(13,17,23,.48);line-height:1.35;margin-top:2px;font-family: 'DM Sans', sans-serif;}.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}#tdisplay{font-size:12px;font-weight:600;color:var(--ink);background:var(--paper2);padding:9px 10px;border-radius:5px;margin-bottom:.85rem;font-family:'DM Mono';line-height:1.5}
 .calcbtn{width:100%;height:48px;font-family:'Golos Text',sans-serif;font-size:15px;font-weight:700;cursor:pointer;border:none;border-radius:4px;background:var(--gold);color:#fff;margin-top:1rem;transition:all .3s;text-transform:uppercase;letter-spacing:1px;box-shadow:0 4px 15px rgba(212,175,55,.3)}.calcbtn:hover{background:#b5952f;transform:translateY(-2px);box-shadow:0 8px 25px rgba(212,175,55,.5)}.calcbtn:active{transform:translateY(0)}.secondary{background:var(--ink2)!important}
 .re{min-height:280px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:rgba(13,17,23,.3);text-align:center;font-family: 'DM Sans', sans-serif;}.reico{font-size:40px}.retit{font-size:15px;font-weight:700}.resub{font-size:12px;line-height:1.5}
-.info-panel{background:var(--ink2);border-radius:10px;padding:1.2rem;color:#fff;margin-bottom:1rem}.info-panel h4{font-family:'DM Serif Display';font-size:19px;color:var(--gold2);margin-bottom:.75rem}.info-panel p{font-size:13px;color:rgba(255,255,255,.68);line-height:1.7;margin-bottom:.55rem;font-family: 'DM Sans', sans-serif;}.info-panel strong{color:rgba(255,255,255,.95)}
+.info-panel{background:var(--ink2);border-radius:10px;padding:1.2rem;color:#fff;margin-bottom:1rem}.info-panel h3,.info-panel h4{font-family:'DM Serif Display';font-size:19px;color:var(--gold2);margin-bottom:.75rem}.info-panel p{font-size:13px;color:rgba(255,255,255,.68);line-height:1.7;margin-bottom:.55rem;font-family: 'DM Sans', sans-serif;}.info-panel strong{color:rgba(255,255,255,.95)}
 .r-header{border-radius:9px;padding:1.25rem;margin-bottom:1rem;text-align:center}.r-header.gold{background:linear-gradient(135deg,#1a1200,#2d1f00)}.r-header.blue{background:linear-gradient(135deg,#0a1628,#0d2040)}.rhl{font-size:11px;font-family:'DM Mono';text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}.rhv{font-family:'DM Serif Display';font-size:36px;letter-spacing:-1px;margin:.25rem 0}.rhs{font-size:12px;opacity:.75;font-family: 'DM Sans', sans-serif;}
 .rmet{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:1rem}.rmc{background:var(--paper2);border-radius:6px;padding:10px 12px}.rml{font-size:11px;color:rgba(13,17,23,.55);margin-bottom:4px;font-family: 'DM Sans', sans-serif;}.rmv{font-size:18px;font-weight:800;color:var(--ink);font-family: 'DM Sans', sans-serif;}.rms{font-size:10px;color:rgba(13,17,23,.45);font-family:'DM Mono';margin-top:2px;line-height:1.35}
 .dtit{font-size:11px;font-family:'DM Mono';letter-spacing:.08em;color:rgba(13,17,23,.46);text-transform:uppercase;margin-bottom:.5rem;margin-top:.75rem}table.dt{width:100%;border-collapse:collapse;font-size:12px;font-family: 'DM Sans', sans-serif;table-layout:fixed;}table.dt th,table.dt td{word-wrap:break-word;overflow-wrap:break-word;}table.dt th{text-align:left;font-weight:600;color:rgba(13,17,23,.55);font-size:11px;padding:6px 8px;border-bottom:2px solid var(--paper3);font-family:'DM Mono'}table.dt tr{border-bottom:1px solid var(--paper3)}table.dt tr:last-child{border-bottom:none}table.dt td{padding:8px;vertical-align:top}.tdc{font-weight:700;color:var(--ink);font-size:13px}.tdn{font-size:10px;font-family:'DM Mono';color:rgba(13,17,23,.45);margin-top:2px}.tdv{text-align:right;font-weight:800;font-size:13px;white-space:nowrap;color:var(--gold)}.tdf{text-align:right;font-weight:900;font-size:14px;background:var(--paper2);padding:10px 8px;border-top:2px solid var(--paper3)}
@@ -208,7 +233,7 @@ input, select { font-size: 16px !important; }
         <div class="main">
 <div id="tab-patronal" class="tab-content active"><div class="grid"><div>
   <div class="info-panel"><p>Para un cálculo serio, la persona debe proporcionar: <strong>fecha de ingreso, fecha de salida, edad, sexo, causal de salida, si recibe doble jubilación, remuneraciones de los últimos cinco años, fondos de reserva, deducciones y remuneración básica/unificada media del último año para el tope legal</strong>.</p><p>La Resolución 04-2026 ordena que el <strong>fondo global</strong> se calcule con los acuerdos ministeriales vigentes a la fecha de terminación. Si la terminación fue anterior a dichos acuerdos, se usa la tabla del <strong>Art. 218 CT</strong> y se suma el año adicional del <strong>Art. 217 CT</strong>.</p></div>
-  <div class="card"><div class="card-title"><h3>1. Datos personales y tiempo de servicio</h3><small>Base del derecho</small></div>
+  <div class="card"><div class="card-title"><h2>1. Datos personales y tiempo de servicio</h2><small>Base del derecho</small></div>
     <div class="f"><label for="p_nombre">Nombre del trabajador</label><input type="text" id="p_nombre" value="Darwin" placeholder="Nombre completo" name="p_nombre"></div>
     <div class="g3"><div class="f"><label for="p_sexo">Sexo para coeficiente</label><select id="p_sexo" onchange="updCoef()" name="p_sexo"><option value="H">Hombre</option><option value="M">Mujer</option></select></div><div class="f"><label for="p_edad">Edad a la salida/jubilación</label><input type="number" id="p_edad" value="50" min="39" max="99" step="1" onchange="updCoef()" name="p_edad"><span class="hint">Para acuerdo ministerial 2026: 39 a 99. Para Art. 218 CT: 39 a 89.</span></div><div class="f"><label for="p_coef">Coeficiente aplicable</label><input type="number" id="p_coef" step="0.0000000000001" placeholder="Automático o manual" name="p_coef"><span class="hint">Se llena según el régimen escogido. Puedes corregirlo manualmente.</span></div></div>
     <div class="f"><label for="p_regimen">Régimen para fondo global según Resolución 04-2026</label><select id="p_regimen" onchange="updCoef()" name="p_regimen"><option value="auto">Automático por fecha de salida</option><option value="ministerial">Terminación posterior a acuerdos ministeriales: aplicar acuerdo vigente / tabla 2026</option><option value="pre_acuerdo">Terminación anterior a acuerdos ministeriales: Art. 218 CT + año adicional Art. 217 CT</option></select><span class="hint">La resolución prioriza la normativa vigente a la fecha de terminación; si no era aplicable un acuerdo ministerial, usa Art. 218 CT y suma el año adicional del Art. 217.</span></div>
@@ -216,7 +241,7 @@ input, select { font-size: 16px !important; }
     <div class="g2"><div class="f"><label for="p_anios_manual">Años completos manuales</label><input type="number" id="p_anios_manual" min="0" max="60" step="1" placeholder="Opcional: ej. 23" name="p_anios_manual"><span class="hint">Si llenas este campo, tiene prioridad sobre las fechas.</span></div><div class="f"><label for="p_causal">Causal de salida</label><select id="p_causal" name="p_causal"><option value="despido">Despido intempestivo</option><option value="renuncia">Renuncia / acuerdo</option><option value="jubilacion">Jubilación / retiro</option><option value="visto_bueno">Visto bueno / terminación justificada</option></select><span class="hint">Entre 20 y 25 años suele requerirse despido intempestivo para proporcional.</span></div></div>
     <div class="g2"><div class="f"><label for="p_doble">¿Tiene doble jubilación? IESS + patronal</label><select id="p_doble" name="p_doble"><option value="no">No, solo jubilación patronal</option><option value="si">Sí, también recibe/recibirá IESS</option></select><span class="hint">Define el mínimo legal: $30 si solo patronal, $20 si doble jubilación.</span></div><div class="f"><label for="p_tope">Remuneración básica/unificada media del último año</label><input type="number" id="p_tope" value="950" min="0" step="0.01" name="p_tope"><span class="hint">Art. 216 CT: la pensión mensual no debe superar este valor.</span></div></div>
   </div>
-  <div class="card"><div class="card-title"><h3>2. Remuneraciones y valores para el haber individual</h3><small>Art. 216 CT</small></div>
+  <div class="card"><div class="card-title"><h2>2. Remuneraciones y valores para el haber individual</h2><small>Art. 216 CT</small></div>
     <div class="g2"><div class="f"><label for="p_prom_mensual">Promedio mensual de los últimos 5 años</label><input type="number" id="p_prom_mensual" value="950" min="0" step="0.01" name="p_prom_mensual"><span class="hint">Si no conoces el total, escribe aquí el promedio mensual.</span></div><div class="f"><label for="p_total_5">Total ganado en los últimos 5 años</label><input type="number" id="p_total_5" min="0" step="0.01" placeholder="Opcional" name="p_total_5"><span class="hint">Si llenas este campo, se calcula el promedio anual dividiendo para 5.</span></div></div>
     <div class="g2"><div class="f"><label for="p_ultima_rem">Última remuneración mensual referencial</label><input type="number" id="p_ultima_rem" value="950" min="0" step="0.01" name="p_ultima_rem"><span class="hint">Sirve para contraste; el tope se define arriba según Art. 216 CT.</span></div><div class="f"><label for="p_fondos">Fondos de reserva / valores reconocidos</label><input type="number" id="p_fondos" value="0" min="0" step="0.01" name="p_fondos"><span class="hint">Coloca 0 si ya fueron pagados o no aplican.</span></div></div>
     <div class="g2"><div class="f"><label for="p_deducciones">Valores a deducir</label><input type="number" id="p_deducciones" value="0" min="0" step="0.01" name="p_deducciones"><span class="hint">Aportes, anticipos o valores legalmente imputables, si existen.</span></div><div class="f"><label for="p_obs">Observación del caso</label><input type="text" id="p_obs" placeholder="Ej.: fondos de reserva pagados mensualmente" name="p_obs"></div></div>
@@ -224,17 +249,42 @@ input, select { font-size: 16px !important; }
   </div>
 </div><div id="rp-patronal"><div class="card re"><div class="reico">🏢</div><div class="retit">Cálculo patronal mejorado</div><div class="resub">Llena los datos y presiona<br><strong>Calcular pensión jubilar patronal</strong></div></div></div></div></div>
 
-<div id="tab-iess" class="tab-content"><div class="grid"><div><div class="info-panel"><h4>Jubilación IESS referencial</h4><p>Usa los requisitos del Art. 11 y los coeficientes anuales del Art. 13 de la Resolución C.D. 100 compilada por el IESS. La base debe corresponder a los cinco mejores años de aportación determinados por el IESS; no use el último sueldo si no representa esa base.</p></div><div class="card"><div class="card-title"><h3>Datos del afiliado</h3><small>Resolución C.D. 100</small></div><div class="f"><label for="i_nombre">Nombre</label><input id="i_nombre" value="Darwin" name="i_nombre"></div><div class="g2"><div class="f"><label for="i_edad">Edad actual</label><input type="number" id="i_edad" value="50" min="18" max="100" name="i_edad"></div><div class="f"><label for="i_imposiciones">Imposiciones mensuales</label><input type="number" id="i_imposiciones" value="276" min="0" max="900" name="i_imposiciones"><span class="hint">23 años completos = 276 imposiciones.</span></div></div><div class="f"><label for="i_sueldo">Base mensual de cálculo determinada por el IESS</label><input type="number" id="i_sueldo" value="950" min="0" step="0.01" name="i_sueldo"><span class="hint">Promedio de los cinco mejores años conforme al método oficial aplicable.</span></div><button class="calcbtn" style="background:var(--blue)" onclick="calcIESS()">Calcular IESS referencial →</button></div></div><div id="rp-iess" role="status" aria-live="polite" aria-atomic="true"><div class="card re"><div class="reico">🏛️</div><div class="retit">Jubilación IESS</div><div class="resub">Cálculo referencial, no reemplaza el cálculo oficial.</div></div></div></div></div>
+<div id="tab-iess" class="tab-content"><div class="grid"><div><div class="info-panel"><h3>Jubilación IESS referencial</h3><p>Usa los requisitos del Art. 11 y los coeficientes anuales del Art. 13 de la Resolución C.D. 100 compilada por el IESS. La base debe corresponder a los cinco mejores años de aportación determinados por el IESS; no use el último sueldo si no representa esa base.</p></div><div class="card"><div class="card-title"><h2>Datos del afiliado</h2><small>Resolución C.D. 100</small></div><div class="f"><label for="i_nombre">Nombre</label><input id="i_nombre" value="Darwin" name="i_nombre"></div><div class="g2"><div class="f"><label for="i_edad">Edad actual</label><input type="number" id="i_edad" value="50" min="18" max="100" name="i_edad"></div><div class="f"><label for="i_imposiciones">Imposiciones mensuales</label><input type="number" id="i_imposiciones" value="276" min="0" max="900" name="i_imposiciones"><span class="hint">23 años completos = 276 imposiciones.</span></div></div><div class="f"><label for="i_sueldo">Base mensual de cálculo determinada por el IESS</label><input type="number" id="i_sueldo" value="950" min="0" step="0.01" name="i_sueldo"><span class="hint">Promedio de los cinco mejores años conforme al método oficial aplicable.</span></div><button class="calcbtn" style="background:var(--blue)" onclick="calcIESS()">Calcular IESS referencial →</button></div></div><div id="rp-iess" role="status" aria-live="polite" aria-atomic="true"><div class="card re"><div class="reico">🏛️</div><div class="retit">Jubilación IESS</div><div class="resub">Cálculo referencial, no reemplaza el cálculo oficial.</div></div></div></div></div>
 
-<div id="tab-global" class="tab-content"><div class="card"><div class="card-title"><h3>Fondo global / conmutación</h3><small>Resolución 04-2026</small></div><div class="al b"><strong>Cómo usar este módulo:</strong> Primero calcula la jubilación patronal en la pestaña principal. El sistema escogerá entre: acuerdo ministerial vigente a la fecha de terminación; o, si la terminación fue anterior a los acuerdos ministeriales, Art. 218 CT + año adicional Art. 217 CT.</div><div id="rp-global"><div class="card re" style="box-shadow:none"><div class="reico">💰</div><div class="retit">Sin cálculo aún</div><div class="resub">Calcula primero la jubilación patronal.</div></div></div></div></div>
+<div id="tab-global" class="tab-content"><div class="card"><div class="card-title"><h2>Fondo global / conmutación</h2><small>Resolución 04-2026</small></div><div class="al b"><strong>Cómo usar este módulo:</strong> Primero calcula la jubilación patronal en la pestaña principal. El sistema escogerá entre: acuerdo ministerial vigente a la fecha de terminación; o, si la terminación fue anterior a los acuerdos ministeriales, Art. 218 CT + año adicional Art. 217 CT.</div><div id="rp-global"><div class="card re" style="box-shadow:none"><div class="reico">💰</div><div class="retit">Sin cálculo aún</div><div class="resub">Calcula primero la jubilación patronal.</div></div></div></div></div>
 
-<div id="tab-coef" class="tab-content"><div class="card"><div class="card-title"><h3>Tablas de coeficientes</h3><small>MDT 2026 y Art. 218 CT</small></div><p style="font-size:13px;color:var(--ink3);line-height:1.6;margin-bottom:1rem">Tabla ministerial 2026 para terminaciones bajo acuerdos ministeriales y tabla del Art. 218 CT para terminaciones anteriores, conforme Resolución CNJ 04-2026. Selecciona una edad para resaltarla.</p><div class="g2"><div class="f"><label for="edad_resaltar">Resaltar edad</label><input type="number" id="edad_resaltar" value="50" min="39" max="99" onchange="buildCoefTable()" name="edad_resaltar"></div><div class="f"><label>Buscar coeficiente rápido</label><button class="calcbtn secondary" onclick="updCoef();showTab('patronal',document.querySelectorAll('.tab')[0])" style="margin:0">Volver al cálculo</button></div></div><table class="escala-table"><thead><tr><th>Edad</th><th>MDT 2026 Hombres</th><th>MDT 2026 Mujeres</th><th>Art. 218 CT</th></tr></thead><tbody id="coef-body"></tbody></table></div></div>
+<div id="tab-coef" class="tab-content"><div class="card"><div class="card-title"><h2>Tablas de coeficientes</h2><small>MDT 2026 y Art. 218 CT</small></div><p style="font-size:13px;color:var(--ink3);line-height:1.6;margin-bottom:1rem">Tabla ministerial 2026 para terminaciones bajo acuerdos ministeriales y tabla del Art. 218 CT para terminaciones anteriores, conforme Resolución CNJ 04-2026. Selecciona una edad para resaltarla.</p><div class="g2"><div class="f"><label for="edad_resaltar">Resaltar edad</label><input type="number" id="edad_resaltar" value="50" min="39" max="99" onchange="buildCoefTable()" name="edad_resaltar"></div><div class="f"><label>Buscar coeficiente rápido</label><button class="calcbtn secondary" onclick="updCoef();showTab('patronal',document.querySelectorAll('.tab')[0])" style="margin:0">Volver al cálculo</button></div></div><table class="escala-table"><thead><tr><th>Edad</th><th>MDT 2026 Hombres</th><th>MDT 2026 Mujeres</th><th>Art. 218 CT</th></tr></thead><tbody id="coef-body"></tbody></table></div></div>
         </div>
 
         <div class="c-footer">Cálculo referencial con Art. 216 del Código del Trabajo, Resolución CNJ 04-2026 y Resolución IESS C.D. 100. No sustituye el cálculo oficial, peritaje contable ni asesoría legal. · <a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a></div>
     </section>
 
     <!-- JS -->
+        
+    <section class="llg-seo-related" aria-label="Enlaces relacionados">
+        <div class="container">
+            <h2 class="llg-related-heading">Asesoría en Derecho Laboral y herramientas relacionadas</h2>
+            <div class="llg-related-grid">
+                    <a class="llg-related-card" href="derecho-laboral.html">
+                        <span class="llg-related-title">Derecho Laboral y Jubilación Patronal</span>
+                        <span class="llg-related-desc">Revisión técnica de actas de finiquito, haberes y fondos globales.</span>
+                    </a>
+                    <a class="llg-related-card" href="gustavo-san-andres.html">
+                        <span class="llg-related-title">Abg. Gustavo San Andrés — Socio Especialista</span>
+                        <span class="llg-related-desc">Experiencia en pasivos laborales, empresas y patrocinio judicial.</span>
+                    </a>
+                    <a class="llg-related-card" href="calculadora-laboral.html">
+                        <span class="llg-related-title">Calculadora de Liquidación Laboral</span>
+                        <span class="llg-related-desc">Calcule décimos, vacaciones, desahucio e indemnizaciones.</span>
+                    </a>
+                    <a class="llg-related-card" href="herramientas-legales.html">
+                        <span class="llg-related-title">Todas las Herramientas Legales</span>
+                        <span class="llg-related-desc">Explore nuestras 4 calculadoras jurídicas gratuitas para Ecuador.</span>
+                    </a>
+            </div>
+        </div>
+    </section>
+
         </main>
 
     <script>
@@ -433,7 +483,7 @@ updTP();updCoef();buildCoefTable();
                 <div class="footer-social">
                     <a href="https://www.facebook.com/profile.php?id=61581507116446" target="_blank" aria-label="Facebook" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-facebook-f"></i></a>
                     <a href="https://www.instagram.com/lisboalegalgroup/" target="_blank" aria-label="Instagram" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-instagram"></i></a>
-                    <a href="https://www.linkedin.com/company/lisboa-legal-group/?viewAsMember=true" target="_blank" aria-label="LinkedIn" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.linkedin.com/company/lisboa-legal-group/" target="_blank" aria-label="LinkedIn" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
                     <a href="https://wa.me/593990967952" target="_blank" aria-label="WhatsApp" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-whatsapp"></i></a>
                 </div>
 

@@ -32,8 +32,10 @@
 
     <!-- Schema.org JSON-LD Person (E-E-A-T) -->
 <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
       "@type": "Person",
       "@id": "https://lisboalegalgroup.github.io/legal/gustavo-san-andres.html/#person",
       "name": "Gustavo San Andrés",
@@ -41,7 +43,8 @@
       "worksFor": {
         "@type": "LegalService",
         "name": "Lisboa Legal Group",
-        "url": "https://lisboalegalgroup.github.io/legal/"
+        "url": "https://lisboalegalgroup.github.io/legal/",
+        "@id": "https://lisboalegalgroup.github.io/legal/#organization"
       },
       "url": "https://lisboalegalgroup.github.io/legal/gustavo-san-andres.html",
       "image": "https://lisboalegalgroup.github.io/legal/gustavo.webp",
@@ -57,7 +60,33 @@
         "addressLocality": "Guayaquil",
         "addressCountry": "EC"
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://lisboalegalgroup.github.io/legal/gustavo-san-andres.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://lisboalegalgroup.github.io/legal/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Equipo",
+          "item": "https://lisboalegalgroup.github.io/legal/#equipo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Gustavo San Andrés",
+          "item": "https://lisboalegalgroup.github.io/legal/gustavo-san-andres.html"
+        }
+      ]
     }
+  ]
+}
     </script>
     <link rel="apple-touch-icon" href="https://lisboalegalgroup.github.io/legal/apple-touch-icon.png">
     <link rel="shortcut icon" href="favicon.png">
@@ -199,6 +228,35 @@
     </section>
 
     <!-- TABS JAVASCRIPT -->
+        
+    <section class="llg-seo-related" aria-label="Enlaces relacionados">
+        <div class="container">
+            <h2 class="llg-related-heading">Áreas de práctica y herramientas relacionadas</h2>
+            <div class="llg-related-grid">
+                    <a class="llg-related-card" href="derecho-societario.html">
+                        <span class="llg-related-title">Derecho Societario</span>
+                        <span class="llg-related-desc">Constitución de compañías y gobierno corporativo.</span>
+                    </a>
+                    <a class="llg-related-card" href="derecho-laboral.html">
+                        <span class="llg-related-title">Derecho Laboral</span>
+                        <span class="llg-related-desc">Prevención de riesgos laborales y patrocinio empresarial.</span>
+                    </a>
+                    <a class="llg-related-card" href="consultoria-tributaria.html">
+                        <span class="llg-related-title">Consultoría Tributaria</span>
+                        <span class="llg-related-desc">Planificación fiscal y defensa ante el SRI.</span>
+                    </a>
+                    <a class="llg-related-card" href="compliance.html">
+                        <span class="llg-related-title">Compliance Corporativo</span>
+                        <span class="llg-related-desc">Programas de cumplimiento normativo y prevención legal.</span>
+                    </a>
+                    <a class="llg-related-card" href="calculadora-laboral.html">
+                        <span class="llg-related-title">Calculadora Laboral</span>
+                        <span class="llg-related-desc">Estimación referencial de liquidaciones laborales.</span>
+                    </a>
+            </div>
+        </div>
+    </section>
+
         </main>
 
     <script>
@@ -273,7 +331,7 @@
                 <div class="footer-social">
                     <a href="https://www.facebook.com/profile.php?id=61581507116446" target="_blank" aria-label="Facebook" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-facebook-f"></i></a>
                     <a href="https://www.instagram.com/lisboalegalgroup/" target="_blank" aria-label="Instagram" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-instagram"></i></a>
-                    <a href="https://www.linkedin.com/company/lisboa-legal-group/?viewAsMember=true" target="_blank" aria-label="LinkedIn" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.linkedin.com/company/lisboa-legal-group/" target="_blank" aria-label="LinkedIn" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
                     <a href="https://wa.me/593990967952" target="_blank" aria-label="WhatsApp" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-whatsapp"></i></a>
                 </div>
 

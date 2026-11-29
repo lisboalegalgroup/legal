@@ -32,12 +32,59 @@
     <!-- SEO Site Name Configuration -->
     <meta property="og:site_name" content="Lisboa Legal Group">
 <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Lisboa Legal Group",
-      "url": "https://lisboalegalgroup.github.io/"
+      "@type": "Service",
+      "@id": "https://lisboalegalgroup.github.io/legal/derecho-constitucional.html#service",
+      "url": "https://lisboalegalgroup.github.io/legal/derecho-constitucional.html",
+      "name": "Abogados en Derecho Constitucional en Guayaquil, Ecuador",
+      "serviceType": "Derecho Constitucional",
+      "description": "Defensa de garantías jurisdiccionales, acciones de protección, hábeas corpus, medidas cautelares y acciones extraordinarias de protección en Ecuador.",
+      "provider": {
+        "@type": "LegalService",
+        "@id": "https://lisboalegalgroup.github.io/legal/#organization",
+        "name": "Lisboa Legal Group",
+        "url": "https://lisboalegalgroup.github.io/legal/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Guayaquil"
+        },
+        {
+          "@type": "Country",
+          "name": "Ecuador"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://lisboalegalgroup.github.io/legal/derecho-constitucional.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://lisboalegalgroup.github.io/legal/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Áreas de Práctica",
+          "item": "https://lisboalegalgroup.github.io/legal/areas-de-practica.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Derecho Constitucional",
+          "item": "https://lisboalegalgroup.github.io/legal/derecho-constitucional.html"
+        }
+      ]
     }
+  ]
+}
     </script>
     <link rel="apple-touch-icon" href="https://lisboalegalgroup.github.io/legal/apple-touch-icon.png">
     <link rel="shortcut icon" href="favicon.png">
@@ -128,7 +175,7 @@
                     <img loading="lazy" src="img_derecho-constitucional_1.webp" alt="Acciones de Protección" class="sub-service-img" onerror="this.src='oficina-aerea.webp'" width="1024" height="1024" decoding="async">
                 </div>
                 <div class="sub-service-content">
-                    <h4>Acciones de Protección</h4>
+                    <h3>Acciones de Protección</h3>
                     <p>Representación
                         eficaz para reparar derechos infringidos ya sea ante el Estado o particulares.</p>
                 </div>
@@ -138,7 +185,7 @@
                     <img loading="lazy" src="img_derecho-constitucional_2.webp" alt="Hábeas Corpus" class="sub-service-img" onerror="this.src='oficina-aerea.webp'" width="1024" height="1024" decoding="async">
                 </div>
                 <div class="sub-service-content">
-                    <h4>Hábeas Corpus</h4>
+                    <h3>Hábeas Corpus</h3>
                     <p>Medidas urgentes para
                         proteger la libertad e integridad personal.</p>
                 </div>
@@ -148,7 +195,7 @@
                     <img loading="lazy" src="img_derecho-constitucional_3.webp" alt="Acción Extraordinaria de Protección" class="sub-service-img" onerror="this.src='oficina-aerea.webp'" width="1024" height="1024" decoding="async">
                 </div>
                 <div class="sub-service-content">
-                    <h4>Acción Extraordinaria de Protección</h4>
+                    <h3>Acción Extraordinaria de Protección</h3>
                     <p>Recurso ante sentencias definitivas que hayan vulnerado el debido proceso.</p>
                 </div>
             </div>
@@ -157,7 +204,7 @@
                     <img loading="lazy" src="img_derecho-constitucional_4.webp" alt="Derecho de Petición y Hábeas Data" class="sub-service-img" onerror="this.src='oficina-aerea.webp'" width="1024" height="1024" decoding="async">
                 </div>
                 <div class="sub-service-content">
-                    <h4>Derecho de Petición y Hábeas Data</h4>
+                    <h3>Derecho de Petición y Hábeas Data</h3>
                     <p>Garantizando el acceso y rectificación inminente a información de carácter público y bases de
                         datos personales.</p>
                 </div>
@@ -185,7 +232,22 @@
                     <li><a href="herencias-y-sucesiones.html">Sucesiones</a></li>
                     <li><a href="derecho-laboral.html">Derecho Laboral</a></li>
                     <li><a href="derecho-societario.html">Derecho Societario</a></li>
+                    <li><a href="derecho-procesal.html">Derecho Procesal (COGEP)</a></li>
+                    <li><a href="consultoria-tributaria.html">Consultoría Tributaria</a></li>
                 </ul>
+            
+                <div class="sidebar-subblock">
+                    <h3>Socio Especialista</h3>
+                    <ul class="services-menu">
+                    <li><a href="daniel-espinoza.html">Abg. Daniel Espinoza — Socio Fundador</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-subblock">
+                    <h3>Herramientas Relacionadas</h3>
+                    <ul class="services-menu">
+                    <li><a href="calculadora-plazos.html">Calculadora de Plazos Procesales</a></li>
+                    </ul>
+                </div>
             </aside>
         </div>
     </section>
@@ -248,7 +310,7 @@
                 <div class="footer-social">
                     <a href="https://www.facebook.com/profile.php?id=61581507116446" target="_blank" aria-label="Facebook" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-facebook-f"></i></a>
                     <a href="https://www.instagram.com/lisboalegalgroup/" target="_blank" aria-label="Instagram" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-instagram"></i></a>
-                    <a href="https://www.linkedin.com/company/lisboa-legal-group/?viewAsMember=true" target="_blank" aria-label="LinkedIn" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.linkedin.com/company/lisboa-legal-group/" target="_blank" aria-label="LinkedIn" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
                     <a href="https://wa.me/593990967952" target="_blank" aria-label="WhatsApp" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-whatsapp"></i></a>
                 </div>
 

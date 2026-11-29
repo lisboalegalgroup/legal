@@ -1242,6 +1242,7 @@
     padding: 20px;
 }
 
+.sub-service-content h3,
 .sub-service-content h4 {
     color: var(--primary-blue);
     font-size: 1.05rem;

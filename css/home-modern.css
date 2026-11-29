@@ -1894,6 +1894,7 @@ html.llg-js:not(.llg-reduced-motion) .hero-line-inner {
     max-width: 980px;
 }
 
+.pledge-signature h3,
 .pledge-signature h4 {
     font-family: var(--llg-mono);
     font-size: 0.72rem;

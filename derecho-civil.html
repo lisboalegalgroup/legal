@@ -32,12 +32,59 @@
     <!-- SEO Site Name Configuration -->
     <meta property="og:site_name" content="Lisboa Legal Group">
 <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Lisboa Legal Group",
-      "url": "https://lisboalegalgroup.github.io/"
+      "@type": "Service",
+      "@id": "https://lisboalegalgroup.github.io/legal/derecho-civil.html#service",
+      "url": "https://lisboalegalgroup.github.io/legal/derecho-civil.html",
+      "name": "Abogados de Derecho Civil en Guayaquil, Ecuador",
+      "serviceType": "Derecho Civil",
+      "description": "Asesoría y patrocinio en contratos, obligaciones, derechos reales, responsabilidad civil, cobro de carteras, garantías y litigios civiles en Guayaquil y Ecuador.",
+      "provider": {
+        "@type": "LegalService",
+        "@id": "https://lisboalegalgroup.github.io/legal/#organization",
+        "name": "Lisboa Legal Group",
+        "url": "https://lisboalegalgroup.github.io/legal/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Guayaquil"
+        },
+        {
+          "@type": "Country",
+          "name": "Ecuador"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://lisboalegalgroup.github.io/legal/derecho-civil.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://lisboalegalgroup.github.io/legal/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Áreas de Práctica",
+          "item": "https://lisboalegalgroup.github.io/legal/areas-de-practica.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Derecho Civil",
+          "item": "https://lisboalegalgroup.github.io/legal/derecho-civil.html"
+        }
+      ]
     }
+  ]
+}
     </script>
     <link rel="apple-touch-icon" href="https://lisboalegalgroup.github.io/legal/apple-touch-icon.png">
     <link rel="shortcut icon" href="favicon.png">
@@ -132,7 +179,7 @@
                     <img loading="lazy" src="img_derecho-civil_1.webp" alt="Contratos y Obligaciones" class="sub-service-img" onerror="this.src='oficina-aerea.webp'" width="1024" height="1024" decoding="async">
                 </div>
                 <div class="sub-service-content">
-                    <h4>Contratos y Obligaciones</h4>
+                    <h3>Contratos y Obligaciones</h3>
                     <p>Redacción,
                         revisión y negociación de contratos civiles y mercantiles (compraventa, arrendamiento, comodato,
                         entre otros).</p>
@@ -143,7 +190,7 @@
                     <img loading="lazy" src="img_derecho-civil_2.webp" alt="Derechos Reales y Propiedad" class="sub-service-img" onerror="this.src='oficina-aerea.webp'" width="1024" height="1024" decoding="async">
                 </div>
                 <div class="sub-service-content">
-                    <h4>Derechos Reales y Propiedad</h4>
+                    <h3>Derechos Reales y Propiedad</h3>
                     <p>Asesoría en
                         acciones reivindicatorias, posesorias, prescripción adquisitiva de dominio, y amparo de la
                         propiedad.</p>
@@ -154,7 +201,7 @@
                     <img loading="lazy" src="img_derecho-civil_3.webp" alt="Responsabilidad Civil Excontractual" class="sub-service-img" onerror="this.src='oficina-aerea.webp'" width="1024" height="1024" decoding="async">
                 </div>
                 <div class="sub-service-content">
-                    <h4>Responsabilidad Civil Excontractual</h4>
+                    <h3>Responsabilidad Civil Excontractual</h3>
                     <p>Reclamación y defensa por daños y perjuicios derivados de accidentes, negligencia médica o
                         responsabilidad corporativa.</p>
                 </div>
@@ -164,7 +211,7 @@
                     <img loading="lazy" src="img_derecho-civil_4.webp" alt="Cobro de Carteras" class="sub-service-img" onerror="this.src='oficina-aerea.webp'" width="1024" height="1024" decoding="async">
                 </div>
                 <div class="sub-service-content">
-                    <h4>Cobro de Carteras</h4>
+                    <h3>Cobro de Carteras</h3>
                     <p>Gestión y recuperación
                         extrajudicial y judicial de obligaciones vencidas, letras de cambio y pagarés.</p>
                 </div>
@@ -174,7 +221,7 @@
                     <img loading="lazy" src="img_derecho-civil_5.webp" alt="Garantías y Fideicomisos" class="sub-service-img" onerror="this.src='oficina-aerea.webp'" width="1024" height="1024" decoding="async">
                 </div>
                 <div class="sub-service-content">
-                    <h4>Garantías y Fideicomisos</h4>
+                    <h3>Garantías y Fideicomisos</h3>
                     <p>Estructuración de
                         garantías reales y personales para amparar acreencias y negocios jurídicos de alto nivel.</p>
                 </div>
@@ -202,7 +249,22 @@
                     <li><a href="herencias-y-sucesiones.html">Sucesiones</a></li>
                     <li><a href="derecho-laboral.html">Derecho Laboral</a></li>
                     <li><a href="derecho-societario.html">Derecho Societario</a></li>
+                    <li><a href="derecho-procesal.html">Derecho Procesal (COGEP)</a></li>
+                    <li><a href="consultoria-tributaria.html">Consultoría Tributaria</a></li>
                 </ul>
+            
+                <div class="sidebar-subblock">
+                    <h3>Socio Especialista</h3>
+                    <ul class="services-menu">
+                    <li><a href="karol-carvajal.html">Abg. Karol Carvajal — Abogada Socia</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-subblock">
+                    <h3>Herramientas Relacionadas</h3>
+                    <ul class="services-menu">
+                    <li><a href="calculadora-plazos.html">Calculadora de Plazos Procesales</a></li>
+                    </ul>
+                </div>
             </aside>
         </div>
     </section>
@@ -265,7 +327,7 @@
                 <div class="footer-social">
                     <a href="https://www.facebook.com/profile.php?id=61581507116446" target="_blank" aria-label="Facebook" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-facebook-f"></i></a>
                     <a href="https://www.instagram.com/lisboalegalgroup/" target="_blank" aria-label="Instagram" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-instagram"></i></a>
-                    <a href="https://www.linkedin.com/company/lisboa-legal-group/?viewAsMember=true" target="_blank" aria-label="LinkedIn" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.linkedin.com/company/lisboa-legal-group/" target="_blank" aria-label="LinkedIn" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a>
                     <a href="https://wa.me/593990967952" target="_blank" aria-label="WhatsApp" class="social-square" rel="noopener noreferrer"><i aria-hidden="true" class="fab fa-whatsapp"></i></a>
                 </div>
 
